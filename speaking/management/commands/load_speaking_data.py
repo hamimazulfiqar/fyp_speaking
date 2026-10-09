@@ -61,3 +61,4 @@ class Command(BaseCommand):
             f"books={Book.objects.count()} tests={Test.objects.count()} parts={Part.objects.count()} "
             f"cue_cards={CueCard.objects.count()} topics={Topic.objects.count()} questions={Question.objects.count()}"
         )
+

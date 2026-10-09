@@ -12,16 +12,21 @@
 - [x] **A8** — speaking/models.py written (Book, Test, Part, CueCard, Topic, Question).
 - [x] **A9** — speaking/management/commands/load_speaking_data.py written.
 - [x] **A10** — .gitignore, .env.example, .env, README.md, docs/PROGRESS.md written.
-- [ ] **A11** — `manage.py check` + `makemigrations speaking` (next)
-- [ ] **A12** — Server smoke test on port 8002
-- [ ] **A13** — Git init and initial commit
+- [x] **A11** — `manage.py check` → "System check identified no issues". `makemigrations speaking` → 0001_initial.py with 6 models confirmed.
+- [x] **A12** — Server smoke test: `Invoke-RestMethod http://127.0.0.1:8002/api/speaking/health/` → service=speaking status=ok ✅
+- [x] **A13** — git init -b main, verified .env/venv/__pycache__ excluded, committed "Speaking service: initial scaffold" (24 files).
+
+**Next: Step B** — Waiting for user to set DATABASE_URL in speaking\.env and reply "env ready".
 
 ## Step B Checklist (after user says "env ready")
 
-- [ ] **B1** — Confirm DATABASE_URL key exists in .env
-- [ ] **B2** — Test health/db/ endpoint
-- [ ] **B3** — sqlmigrate: verify all table names start with speaking_
-- [ ] **B4** — migrate speaking
-- [ ] **B5** — load_speaking_data (expect books=15 tests=60 ...)
-- [ ] **B6** — Git commit: question bank tables and loader
-- [ ] **B7** — Final report
+- [x] **B1** — Confirm DATABASE_URL key exists in .env ✅
+- [x] **B2** — Test health/db/ endpoint ✅
+- [x] **B3** — sqlmigrate: verify all table names start with speaking_ ✅
+- [x] **B4** — migrate speaking ✅
+- [x] **B5** — load_speaking_data (books=15 tests=60 parts=180 cue_cards=60 topics=188 questions=612) ✅
+- [x] **B6** — Git commit: question bank tables and loader ✅
+- [x] **B7** — Final report ✅
+
+Phase 1 complete
+

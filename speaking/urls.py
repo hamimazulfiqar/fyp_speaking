@@ -6,3 +6,4 @@ urlpatterns = [
     path("health/", views.health),
     path("health/db/", views.health_db),
 ]
+

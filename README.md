@@ -21,3 +21,4 @@ python manage.py runserver 8002
 python manage.py migrate speaking
 python manage.py load_speaking_data
 ```
+
