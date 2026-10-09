@@ -1,0 +1,2421 @@
+{
+  "source": "Cambridge IELTS Speaking Questions (Books 2-15, including both 11 Academic & 11 General Training)",
+  "total_books": 16,
+  "total_tests": 64,
+  "books": [
+    {
+      "book": "Cambridge IELTS 2",
+      "tests": [
+        {
+          "test_number": 1,
+          "part_1": {
+            "topic": "Family",
+            "questions": [
+              "Do you have a large family or a small family?",
+              "Can you tell me something about them?",
+              "How much time do you manage to spend with members of your family?",
+              "What sorts of things do you like to do together?",
+              "Did/Do you get on well with your family? [Why?]"
+            ]
+          },
+          "part_2_cue_card": {
+            "topic": "Describe a teacher who has influenced you in your education.",
+            "prompt": "You should say: where you met them, what subject they taught, what was special about them, and explain why this person influenced you so much.",
+            "preparation_time": "1 minute",
+            "speaking_time": "1 to 2 minutes"
+          },
+          "part_3": {
+            "topics": [
+              {
+                "topic": "Developments in education",
+                "questions": [
+                  "How has education changed in your country in the last 10 years?",
+                  "What changes do you foresee in the next 50 years?"
+                ]
+              },
+              {
+                "topic": "A national education system",
+                "questions": [
+                  "How do the expectations of today's school leavers compare with those of the previous generation?",
+                  "What role do you think extracurricular activities play in education?"
+                ]
+              },
+              {
+                "topic": "Different styles/methods of teaching and learning",
+                "questions": [
+                  "What method of learning works best for you?",
+                  "How beneficial do you think it is to group students according to their level of ability?"
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "test_number": 2,
+          "part_1": {
+            "topic": "Festivals",
+            "questions": [
+              "Tell me about the most important festival in your country.",
+              "What special food and activities are connected with this festival?",
+              "What do you most enjoy about it?",
+              "Do you think festivals are important for a country? [Why?]"
+            ]
+          },
+          "part_2_cue_card": {
+            "topic": "Describe a film or a TV programme which has made a strong impression on you.",
+            "prompt": "You should say: what kind of film or TV programme it was, e.g. comedy, when you saw the film or TV programme, what the film or TV programme was about, and explain why this film or TV programme made such an impression on you.",
+            "preparation_time": "1 minute",
+            "speaking_time": "1 to 2 minutes"
+          },
+          "part_3": {
+            "topics": [
+              {
+                "topic": "People's cinema-going habits nowadays",
+                "questions": [
+                  "Do you think the cinema has increased or decreased in popularity in recent years?",
+                  "In your opinion, will this trend continue into the future?"
+                ]
+              },
+              {
+                "topic": "Making a film or TV drama of real/fictional events",
+                "questions": [
+                  "What are the advantages and disadvantages of making films of real-life events?",
+                  "How important do you think it is for a film-maker to remain true to the original story?"
+                ]
+              },
+              {
+                "topic": "Censorship and the freedom of the film-maker/TV producer",
+                "questions": [
+                  "Should films and television be censored or should we be free to choose what we see?",
+                  "How do you think censorship laws will change in the next 20 years?"
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "test_number": 3,
+          "part_1": {
+            "topic": "Visitors",
+            "questions": [
+              "What would you suggest a visitor should see and do in your country?",
+              "Are there any traditional arts or music you would recommend?",
+              "Tell me about the kind of foreign visitors or tourists who go to your country.",
+              "In what ways has tourism changed your country?"
+            ]
+          },
+          "part_2_cue_card": {
+            "topic": "Describe a memorable event in your life.",
+            "prompt": "You should say: when the event took place, where the event took place, what happened exactly, and explain why this event was memorable for you.",
+            "preparation_time": "1 minute",
+            "speaking_time": "1 to 2 minutes"
+          },
+          "part_3": {
+            "topics": [
+              {
+                "topic": "The role of ceremony in our lives",
+                "questions": [
+                  "How important are ceremonies in our lives?",
+                  "Do you see the role of private and public ceremonies changing in the future?"
+                ]
+              },
+              {
+                "topic": "Attitudes to marriage in your country",
+                "questions": [
+                  "Have attitudes to marriage changed in recent years?",
+                  "In what ways do men and women feel differently about marriage, in your opinion?"
+                ]
+              },
+              {
+                "topic": "Events of national/global significance",
+                "questions": [
+                  "What sort of national events make headlines in your country?",
+                  "Does the media in your country pay more attention to global or national events?"
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "test_number": 4,
+          "part_1": {
+            "topic": "Daily Routine",
+            "questions": [
+              "What would you like to change in your daily routine?",
+              "Are all your days the same?",
+              "Tell me about your typical weekday and your typical weekend.",
+              "What is the balance of work/study and free time in your normal day?"
+            ]
+          },
+          "part_2_cue_card": {
+            "topic": "Describe something you own which is very important to you.",
+            "prompt": "You should say: where you got it from, how long you have had it, what you use it for, and explain why it is so important to you.",
+            "preparation_time": "1 minute",
+            "speaking_time": "1 to 2 minutes"
+          },
+          "part_3": {
+            "topics": [
+              {
+                "topic": "How values can change",
+                "questions": [
+                  "What kind of possessions show status in your country?",
+                  "Do you think it was different for your grandparents?"
+                ]
+              },
+              {
+                "topic": "The consumer society",
+                "questions": [
+                  "Modern society is often called 'materialistic'. Why do you think this is?",
+                  "Do you think consumerism is a positive or a negative development?"
+                ]
+              },
+              {
+                "topic": "The consumer market",
+                "questions": [
+                  "What is the role of advertising?",
+                  "How do you think the Internet will affect buying patterns in the future?"
+                ]
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "book": "Cambridge IELTS 3",
+      "tests": [
+        {
+          "test_number": 1,
+          "part_1": {
+            "topic": "Family",
+            "questions": [
+              "Do you have a large family or a small family?",
+              "Can you tell me something about them?",
+              "How much time do you manage to spend with members of your family?",
+              "What sorts of things do you like to do together?",
+              "Did/Do you get on well with your family? [Why?]"
+            ]
+          },
+          "part_2_cue_card": {
+            "topic": "Describe a teacher who has influenced you in your education.",
+            "prompt": "You should say: where you met them, what subject they taught, what was special about them, and explain why this person influenced you so much.",
+            "preparation_time": "1 minute",
+            "speaking_time": "1 to 2 minutes"
+          },
+          "part_3": {
+            "topics": [
+              {
+                "topic": "Developments in education",
+                "questions": [
+                  "How has education changed in your country in the last 10 years?",
+                  "What changes do you foresee in the next 50 years?"
+                ]
+              },
+              {
+                "topic": "A national education system",
+                "questions": [
+                  "How do the expectations of today's school leavers compare with those of the previous generation?",
+                  "What role do you think extracurricular activities play in education?"
+                ]
+              },
+              {
+                "topic": "Different styles/methods of teaching and learning",
+                "questions": [
+                  "What method of learning works best for you?",
+                  "How beneficial do you think it is to group students according to their level of ability?"
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "test_number": 2,
+          "part_1": {
+            "topic": "Festivals",
+            "questions": [
+              "Tell me about the most important festival in your country.",
+              "What special food and activities are connected with this festival?",
+              "What do you most enjoy about it?",
+              "Do you think festivals are important for a country? [Why?]"
+            ]
+          },
+          "part_2_cue_card": {
+            "topic": "Describe a film or a TV programme which has made a strong impression on you.",
+            "prompt": "You should say: what kind of film or TV programme it was, e.g. comedy, when you saw the film or TV programme, what the film or TV programme was about, and explain why this film or TV programme made such an impression on you.",
+            "preparation_time": "1 minute",
+            "speaking_time": "1 to 2 minutes"
+          },
+          "part_3": {
+            "topics": [
+              {
+                "topic": "People's cinema-going habits nowadays",
+                "questions": [
+                  "Do you think the cinema has increased or decreased in popularity in recent years?",
+                  "In your opinion, will this trend continue into the future?"
+                ]
+              },
+              {
+                "topic": "Making a film or TV drama of real/fictional events",
+                "questions": [
+                  "What are the advantages and disadvantages of making films of real-life events?",
+                  "How important do you think it is for a film-maker to remain true to the original story?"
+                ]
+              },
+              {
+                "topic": "Censorship and the freedom of the film-maker/TV producer",
+                "questions": [
+                  "Should films and television be censored or should we be free to choose what we see?",
+                  "How do you think censorship laws will change in the next 20 years?"
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "test_number": 3,
+          "part_1": {
+            "topic": "Visitors",
+            "questions": [
+              "What would you suggest a visitor should see and do in your country?",
+              "Are there any traditional arts or music you would recommend?",
+              "Tell me about the kind of foreign visitors or tourists who go to your country.",
+              "In what ways has tourism changed your country?"
+            ]
+          },
+          "part_2_cue_card": {
+            "topic": "Describe a memorable event in your life.",
+            "prompt": "You should say: when the event took place, where the event took place, what happened exactly, and explain why this event was memorable for you.",
+            "preparation_time": "1 minute",
+            "speaking_time": "1 to 2 minutes"
+          },
+          "part_3": {
+            "topics": [
+              {
+                "topic": "The role of ceremony in our lives",
+                "questions": [
+                  "How important are ceremonies in our lives?",
+                  "Do you see the role of private and public ceremonies changing in the future?"
+                ]
+              },
+              {
+                "topic": "Attitudes to marriage in your country",
+                "questions": [
+                  "Have attitudes to marriage changed in recent years?",
+                  "In what ways do men and women feel differently about marriage, in your opinion?"
+                ]
+              },
+              {
+                "topic": "Events of national/global significance",
+                "questions": [
+                  "What sort of national events make headlines in your country?",
+                  "Does the media in your country pay more attention to global or national events?"
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "test_number": 4,
+          "part_1": {
+            "topic": "Daily Routine",
+            "questions": [
+              "What would you like to change in your daily routine?",
+              "Are all your days the same?",
+              "Tell me about your typical weekday and your typical weekend.",
+              "What is the balance of work/study and free time in your normal day?"
+            ]
+          },
+          "part_2_cue_card": {
+            "topic": "Describe something you own which is very important to you.",
+            "prompt": "You should say: where you got it from, how long you have had it, what you use it for, and explain why it is so important to you.",
+            "preparation_time": "1 minute",
+            "speaking_time": "1 to 2 minutes"
+          },
+          "part_3": {
+            "topics": [
+              {
+                "topic": "How values can change",
+                "questions": [
+                  "What kind of possessions show status in your country?",
+                  "Do you think it was different for your grandparents?"
+                ]
+              },
+              {
+                "topic": "The consumer society",
+                "questions": [
+                  "Modern society is often called 'materialistic'. Why do you think this is?",
+                  "Do you think consumerism is a positive or a negative development?"
+                ]
+              },
+              {
+                "topic": "The consumer market",
+                "questions": [
+                  "What is the role of advertising?",
+                  "How do you think the Internet will affect buying patterns in the future?"
+                ]
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "book": "Cambridge IELTS 4",
+      "tests": [
+        {
+          "test_number": 1,
+          "part_1": {
+            "topic": "Friends",
+            "questions": [
+              "Are your friends mostly your age or different ages? [Why?]",
+              "Do you usually see your friends during the week or at weekends? [Why?]",
+              "The last time you saw your friends, what did you do together?",
+              "In what ways are your friends important to you?"
+            ]
+          },
+          "part_2_cue_card": {
+            "topic": "Describe an interesting historic place.",
+            "prompt": "You should say: what it is, where it is located, what you can see there now, and explain why this place is interesting.",
+            "preparation_time": "1 minute",
+            "speaking_time": "1 to 2 minutes"
+          },
+          "part_3": {
+            "topics": [
+              {
+                "topic": "Looking after historic places",
+                "questions": [
+                  "How do people in your country feel about protecting historic buildings?",
+                  "Do you think an area can benefit from having an interesting historic place locally? In what way?",
+                  "What do you think will happen to historic places or buildings in the future? Why?"
+                ]
+              },
+              {
+                "topic": "The teaching of history at school",
+                "questions": [
+                  "How were you taught history when you were at school?",
+                  "Are there other ways people can learn about history, apart from at school? How?",
+                  "Do you think history will still be a school subject in the future? Why?"
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "test_number": 2,
+          "part_1": {
+            "topic": "Food and cooking",
+            "questions": [
+              "What kinds of food do you like to eat?",
+              "What kind of new food would you like to try? [Why?]",
+              "Do you like cooking? [Why/Why not?]",
+              "What was the last meal you cooked?",
+              "Do you prefer home-cooked food or food from restaurants? [Why?]"
+            ]
+          },
+          "part_2_cue_card": {
+            "topic": "Describe an interest or hobby that you enjoy.",
+            "prompt": "You should say: how you became interested in it, how long you have been doing it, why you enjoy it, and explain what benefits you get from this interest or hobby.",
+            "preparation_time": "1 minute",
+            "speaking_time": "1 to 2 minutes"
+          },
+          "part_3": {
+            "topics": [
+              {
+                "topic": "The social benefits of hobbies",
+                "questions": [
+                  "Do you think having a hobby is good for people's social life? In what way?",
+                  "Are there any negative effects of a person spending too much time on their hobby? What are they?",
+                  "Why do you think people need to have an interest or hobby?"
+                ]
+              },
+              {
+                "topic": "Leisure time",
+                "questions": [
+                  "In your country, how much time do people spend on work and how much time on leisure? Is this a good balance, do you think?",
+                  "Would you say the amount of free time has changed much in the last fifty years?",
+                  "Do you think people will have more or less free time in the future? Why?"
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "test_number": 3,
+          "part_1": {
+            "topic": "Leisure",
+            "questions": [
+              "Do you have any hobbies or interests? [What are they?]",
+              "How did you become interested in (whatever hobby/interest the candidate mentions)?",
+              "What is there to do in your free time in (candidate's home town/village)?",
+              "How do you usually spend your holidays?",
+              "Is there anywhere you would particularly like to visit? [Why?]"
+            ]
+          },
+          "part_2_cue_card": {
+            "topic": "Describe a river, lake or sea which you like.",
+            "prompt": "You should say: what the river, lake or sea is called, where it is, what the land near it is like, and explain why you like this river, lake or sea.",
+            "preparation_time": "1 minute",
+            "speaking_time": "1 to 2 minutes"
+          },
+          "part_3": {
+            "topics": [
+              {
+                "topic": "Water-based leisure activities",
+                "questions": [
+                  "What do people enjoy doing when they visit rivers, lakes or the sea?",
+                  "Why do you think these activities are popular?",
+                  "What benefits do you think people get from the activities they enjoy in the water?",
+                  "What are the different advantages of going to the sea or to a swimming pool to enjoy yourself? What do you think the disadvantages are?"
+                ]
+              },
+              {
+                "topic": "The economic importance of rivers, lakes and the sea",
+                "questions": [
+                  "How does water transport, like boats and ships, compare with other kinds? Are there any advantages/disadvantages of water transport?",
+                  "How important is it for a town or city to be located near a river or the sea? Why?",
+                  "Have there been any changes in the number of jobs available in fishing and water transport industries, do you think? Why do you think this is?"
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "test_number": 4,
+          "part_1": {
+            "topic": "Your favourite place",
+            "questions": [
+              "What place do you most like to visit?",
+              "How often do you visit this place?",
+              "Why do you like it so much?",
+              "Is it popular with many other people?",
+              "Has it changed very much since you first went there? [In what way?]"
+            ]
+          },
+          "part_2_cue_card": {
+            "topic": "Describe a useful website you have visited.",
+            "prompt": "You should say: what the website was, how you found the address for this website, what the website contained, and explain why it was useful to you.",
+            "preparation_time": "1 minute",
+            "speaking_time": "1 to 2 minutes"
+          },
+          "part_3": {
+            "topics": [
+              {
+                "topic": "The internet and communication",
+                "questions": [
+                  "What effect has the internet had on the way people generally communicate with each other?",
+                  "Why do you think the internet is being used more and more for communication?",
+                  "How reliable do you think information from the internet is? Why?",
+                  "What about the news on the internet?"
+                ]
+              },
+              {
+                "topic": "The internet and shopping",
+                "questions": [
+                  "Why do you think some people use the internet for shopping?",
+                  "Why doesn't everyone use it in this way?",
+                  "What kinds of things are easy to buy and sell online? Can you give me some examples?",
+                  "Do you think shopping on the internet will be more or less popular in the future? Why?"
+                ]
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "book": "Cambridge IELTS 5",
+      "tests": [
+        {
+          "test_number": 1,
+          "part_1": {
+            "topic": "Your country",
+            "questions": [
+              "Which part of your country do most people live in?",
+              "Tell me about the main industries there.",
+              "How easy is it to travel around your country?",
+              "Has your country changed much since you were a child?"
+            ]
+          },
+          "part_2_cue_card": {
+            "topic": "Describe a well-known person you like or admire.",
+            "prompt": "You should say: who this person is, what this person has done, why this person is well known, and explain why you admire this person.",
+            "preparation_time": "1 minute",
+            "speaking_time": "1 to 2 minutes"
+          },
+          "part_3": {
+            "topics": [
+              {
+                "topic": "Famous people in your country",
+                "questions": [
+                  "What kind of people become famous these days?",
+                  "Is this different from the kind of achievement that made people famous in the past? In what way?",
+                  "How do you think people will become famous in the future?"
+                ]
+              },
+              {
+                "topic": "Being in the public eye",
+                "questions": [
+                  "What are the good things about being famous? Are there any disadvantages?",
+                  "How does the media in your country treat famous people?",
+                  "Why do you think ordinary people are interested in the lives of famous people?"
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "test_number": 2,
+          "part_1": {
+            "topic": "Colour",
+            "questions": [
+              "What's your favourite colour? [Why?]",
+              "Do you like the same colours now as you did when you were younger? [Why/Why not?]",
+              "What can you learn about a person from the colours they like?",
+              "Do any colours have a special meaning in your culture?"
+            ]
+          },
+          "part_2_cue_card": {
+            "topic": "Describe a song or a piece of music you like.",
+            "prompt": "You should say: what the song or music is, what kind of song or music it is, where you first heard it, and explain why you like it.",
+            "preparation_time": "1 minute",
+            "speaking_time": "1 to 2 minutes"
+          },
+          "part_3": {
+            "topics": [
+              {
+                "topic": "Music and young people",
+                "questions": [
+                  "What kinds of music are popular with young people in your culture?",
+                  "What do you think influences a young person's taste in music?",
+                  "How has technology affected the kinds of music popular with young people?"
+                ]
+              },
+              {
+                "topic": "Music and society",
+                "questions": [
+                  "Tell me about any traditional music in your culture.",
+                  "How important is it for a culture to have musical traditions?",
+                  "Why do you think countries have national anthems or songs?"
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "test_number": 3,
+          "part_1": {
+            "topic": "Entertainment",
+            "questions": [
+              "Do you prefer relaxing at home or going out in the evening? [Why?]",
+              "When you go out for an evening, what do you like to do?",
+              "How popular is this with other people in your country?",
+              "Is there any kind of entertainment you do not like? [Why/Why not?]"
+            ]
+          },
+          "part_2_cue_card": {
+            "topic": "Describe one of your friends.",
+            "prompt": "You should say: how you met, how long you have known each other, how you spend time together, and explain why you like this person.",
+            "preparation_time": "1 minute",
+            "speaking_time": "1 to 2 minutes"
+          },
+          "part_3": {
+            "topics": [
+              {
+                "topic": "Qualities of friends",
+                "questions": [
+                  "What do you think are the most important qualities for friends to have?",
+                  "Which are more important to people, their family or their friends? Why?",
+                  "What do you think causes friendships to break up?"
+                ]
+              },
+              {
+                "topic": "Other relationships",
+                "questions": [
+                  "What other types of relationship, apart from friends or family, are important in people's lives today?",
+                  "Have relationships with neighbours where you live changed in recent years? How?",
+                  "How important do you think it is for a person to spend some time alone? Why/Why not?"
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "test_number": 4,
+          "part_1": {
+            "topic": "Clothes",
+            "questions": [
+              "How important are clothes and fashion to you? [Why/Why not?]",
+              "What kind of clothes do you dislike? [Why?]",
+              "How different are the clothes you wear now from those you wore 10 years ago?",
+              "What do you think the clothes we wear say about us?"
+            ]
+          },
+          "part_2_cue_card": {
+            "topic": "Describe a festival that is important in your country.",
+            "prompt": "You should say: when the festival occurs, what you did during it, what you like or dislike about it, and explain why this festival is important.",
+            "preparation_time": "1 minute",
+            "speaking_time": "1 to 2 minutes"
+          },
+          "part_3": {
+            "topics": [
+              {
+                "topic": "Purpose of festivals and celebrations",
+                "questions": [
+                  "Why do you think festivals are important events in the working year?",
+                  "Would you agree that the original significance of festivals is often lost today? Is it good or bad, do you think?",
+                  "Do you think that new festivals will be introduced in the future? What kind?"
+                ]
+              },
+              {
+                "topic": "Festivals and the media",
+                "questions": [
+                  "What role does the media play in festivals, do you think?",
+                  "Do you think it's good or bad to watch festivals on TV? Why?",
+                  "How may globalisation affect different festivals around the world?"
+                ]
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "book": "Cambridge IELTS 6",
+      "tests": [
+        {
+          "test_number": 1,
+          "part_1": {
+            "topic": "Dancing",
+            "questions": [
+              "Do you enjoy dancing? [Why/Why not?]",
+              "Has anyone ever taught you to dance? [Why/Why not?]",
+              "Tell me about any traditional dancing in your country.",
+              "Do you think that traditional dancing will be popular in the future? [Why/Why not?]"
+            ]
+          },
+          "part_2_cue_card": {
+            "topic": "Describe someone in your family who you like.",
+            "prompt": "You should say: how this person is related to you, what this person looks like, what kind of person he/she is, and explain why you like this person.",
+            "preparation_time": "1 minute",
+            "speaking_time": "1 to 2 minutes"
+          },
+          "part_3": {
+            "topics": [
+              {
+                "topic": "Family similarities",
+                "questions": [
+                  "In what ways can people in a family be similar to each other?",
+                  "Do you think that daughters are always more similar to mothers than to male relatives?",
+                  "What about sons and fathers?",
+                  "In terms of personality, are people more influenced by their family or by their friends? In what ways?"
+                ]
+              },
+              {
+                "topic": "Genetic research",
+                "questions": [
+                  "Where can people in your country get information about genetic research?",
+                  "How do people in your country feel about genetic research?",
+                  "Should this research be funded by governments or private companies? Why?"
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "test_number": 2,
+          "part_1": {
+            "topic": "Musical instruments",
+            "questions": [
+              "Which instrument do you like listening to most? [Why?]",
+              "Have you ever learned to play a musical instrument? [Which one?]",
+              "Do you think children should learn to play a musical instrument at school? [Why/Why not?]",
+              "How easy would it be to learn to play an instrument without a teacher? [Why?]"
+            ]
+          },
+          "part_2_cue_card": {
+            "topic": "Describe something healthy you enjoy doing.",
+            "prompt": "You should say: what you do, where you do it, who you do it with, and explain why you think doing this is healthy.",
+            "preparation_time": "1 minute",
+            "speaking_time": "1 to 2 minutes"
+          },
+          "part_3": {
+            "topics": [
+              {
+                "topic": "Keeping fit and healthy",
+                "questions": [
+                  "What do most people do to keep fit in your country?",
+                  "How important is it for people to do some regular physical exercise?"
+                ]
+              },
+              {
+                "topic": "Health and modern lifestyles",
+                "questions": [
+                  "Why do some people think that modern lifestyles are not healthy?",
+                  "Why do some people choose to lead unhealthy lives?",
+                  "Should individuals or governments be responsible for making people's lifestyle healthy?",
+                  "What could be done to encourage people to live in a healthy way?"
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "test_number": 3,
+          "part_1": {
+            "topic": "Traffic where you live",
+            "questions": [
+              "How do most people travel to work where you live?",
+              "What traffic problems are there in your area? [Why?]",
+              "How do traffic problems affect you?",
+              "How would you reduce the traffic problems in your area?"
+            ]
+          },
+          "part_2_cue_card": {
+            "topic": "Describe a game or sport you enjoy playing.",
+            "prompt": "You should say: what kind of game or sport it is, who you play it with, where you play it, and explain why you enjoy playing it.",
+            "preparation_time": "1 minute",
+            "speaking_time": "1 to 2 minutes"
+          },
+          "part_3": {
+            "topics": [
+              {
+                "topic": "Children's games",
+                "questions": [
+                  "How have games changed from the time when you were a child?",
+                  "Do you think this has been a positive change? Why?",
+                  "Why do you think children like playing games?"
+                ]
+              },
+              {
+                "topic": "Games and competition",
+                "questions": [
+                  "Do you think competitive games are good or bad for children? In what ways?",
+                  "How can games sometimes help to unite people?",
+                  "Why is competition often seen as important in today's society?"
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "test_number": 4,
+          "part_1": {
+            "topic": "Your friends",
+            "questions": [
+              "Do you prefer to have one particular friend or a group of friends? [Why?]",
+              "What do you like doing most with your friend/s?",
+              "Do you think it's important to keep in contact with friends you knew as a child? [Why/Why not?]",
+              "What makes a friend into a good friend?"
+            ]
+          },
+          "part_2_cue_card": {
+            "topic": "Describe an important choice you had to make in your life.",
+            "prompt": "You should say: when you had to make this choice, what you had to choose between, whether you made a good choice, and explain how you felt when you were making this choice.",
+            "preparation_time": "1 minute",
+            "speaking_time": "1 to 2 minutes"
+          },
+          "part_3": {
+            "topics": [
+              {
+                "topic": "Important choices",
+                "questions": [
+                  "What are the typical choices people make at different stages of their lives?",
+                  "Should important choices be made by parents rather than by young adults?",
+                  "Why do some people like to discuss choices with other people?"
+                ]
+              },
+              {
+                "topic": "Choices in everyday life",
+                "questions": [
+                  "What kind of choices do people have to make in their everyday life?",
+                  "Why do some people choose to do the same things every day? Are there any disadvantages in this?",
+                  "Do you think that people today have more choices to make today than in the past?"
+                ]
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "book": "Cambridge IELTS 7",
+      "tests": [
+        {
+          "test_number": 1,
+          "part_1": {
+            "topic": "Keeping in contact with people",
+            "questions": [
+              "How do you usually contact your friends? [Why?]",
+              "Do you prefer to contact different people in different ways? [Why?]",
+              "Do you find it easy to keep in contact with friends and family? [Why/Why not?]",
+              "In your country, did people in the past keep in contact in the same ways as they do today? [Why/Why not?]"
+            ]
+          },
+          "part_2_cue_card": {
+            "topic": "Describe a party that you enjoyed.",
+            "prompt": "You should say: whose party it was and what it was celebrating, where the party was held and who went to it, what people did during the party, and explain what you enjoyed about this party.",
+            "preparation_time": "1 minute",
+            "speaking_time": "1 to 2 minutes"
+          },
+          "part_3": {
+            "topics": [
+              {
+                "topic": "Family parties",
+                "questions": [
+                  "What are the main reasons why people organise family parties in your country?",
+                  "In some places people spend a lot of money on parties that celebrate special family events. Is this ever true in your country?",
+                  "Do you think this is a good trend or a bad trend?",
+                  "Are there many differences between family parties and parties given by friends? Why do you think this is?"
+                ]
+              },
+              {
+                "topic": "National celebrations",
+                "questions": [
+                  "What kinds of national celebration do you have in your country?",
+                  "Who tends to enjoy national celebrations more: young people or old people? Why?",
+                  "Why do you think some people think that national celebrations are a waste of government money? Would you agree or disagree with this view? Why?"
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "test_number": 2,
+          "part_1": {
+            "topic": "Laughing",
+            "questions": [
+              "What kinds of thing make you laugh?",
+              "Do you like making other people laugh? [Why/Why not?]",
+              "Do you think it's important for people to laugh? [Why/Why not?]",
+              "Is laughing the same as feeling happy, do you think? [Why/Why not?]"
+            ]
+          },
+          "part_2_cue_card": {
+            "topic": "Describe an idea you had for improving something at work or college.",
+            "prompt": "You should say: when and where you had your idea, what your idea was, who you told about your idea, and explain why you thought your idea would make an improvement.",
+            "preparation_time": "1 minute",
+            "speaking_time": "1 to 2 minutes"
+          },
+          "part_3": {
+            "topics": [
+              {
+                "topic": "Ideas and education",
+                "questions": [
+                  "Some people think that education should be about memorising the important ideas of the past. Do you agree or disagree? Why?",
+                  "Should education encourage students to have their own new ideas? Why?",
+                  "How do you think teachers could help students to develop and share their own ideas?"
+                ]
+              },
+              {
+                "topic": "Ideas in the workplace",
+                "questions": [
+                  "Should employers encourage their workers to have new ideas about improving the company? Why?",
+                  "Do you think people sometimes dislike ideas just because they are new? Why?",
+                  "What is more difficult: having new ideas or putting them into practice? Which is more important for a successful company?"
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "test_number": 3,
+          "part_1": {
+            "topic": "Cold weather",
+            "questions": [
+              "Have you ever been in very cold weather? [When?]",
+              "How often is the weather cold where you come from?",
+              "Are some parts of your country colder than others? [Why?]",
+              "Would you prefer to live in a hot place or a cold place? [Why?]"
+            ]
+          },
+          "part_2_cue_card": {
+            "topic": "Describe a competition (e.g. TV, college/work or sports competition) that you took part in.",
+            "prompt": "You should say: what kind of competition it was and how you found out about it, what you had to do, what the prizes were, and explain why you chose to take part in this competition.",
+            "preparation_time": "1 minute",
+            "speaking_time": "1 to 2 minutes"
+          },
+          "part_3": {
+            "topics": [
+              {
+                "topic": "Competitions in school",
+                "questions": [
+                  "Why do you think some school teachers use competitions as class activities?",
+                  "Do you think it is a good thing to give prizes to children who do well at school? Why?",
+                  "Would you say that schools for young children have become more or less competitive since you were that age? Why?"
+                ]
+              },
+              {
+                "topic": "Sporting competitions",
+                "questions": [
+                  "What are the advantages and disadvantages of intensive training for young sportspeople?",
+                  "Some people think that competition leads to a better performance from sports stars. Others think it just makes players feel insecure. What is your opinion?",
+                  "Do you think that it is possible to become too competitive in sport? In what way?"
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "test_number": 4,
+          "part_1": {
+            "topic": "Travelling to work or college",
+            "questions": [
+              "How do you usually travel to work or college? [Why?]",
+              "Have you always travelled to work/college in the same way? [Why/Why not?]",
+              "What do you like about travelling to work/college this way?",
+              "What changes would improve the way you travel to work/college? [Why?]"
+            ]
+          },
+          "part_2_cue_card": {
+            "topic": "Describe a piece of electronic equipment that you find useful.",
+            "prompt": "You should say: what it is, how you learned to use it, how long you have had it, and explain why you find this piece of electronic equipment useful.",
+            "preparation_time": "1 minute",
+            "speaking_time": "1 to 2 minutes"
+          },
+          "part_3": {
+            "topics": [
+              {
+                "topic": "Technology and housework",
+                "questions": [
+                  "What kinds of machine are used for housework in modern homes in your country?",
+                  "How have these machines benefited people?",
+                  "Are there any negative effects of using them?",
+                  "Do you think all new homes will be equipped with household machines in the future? Why?"
+                ]
+              },
+              {
+                "topic": "Technology in the workplace",
+                "questions": [
+                  "What kinds of equipment do most workers need to use in offices today?",
+                  "How have developments in technology affected employment in your country?",
+                  "Some people think that technology has brought more stress than benefits to employed people nowadays. Would you agree or disagree? Why?"
+                ]
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "book": "Cambridge IELTS 8",
+      "tests": [
+        {
+          "test_number": 1,
+          "part_1": {
+            "topic": "Neighbours",
+            "questions": [
+              "How well do you know the people who live next door to you?",
+              "How often do you see them? [Why/Why not?]",
+              "What kinds of problem do people sometimes have with their neighbours?",
+              "How do you think neighbours can help each other?"
+            ]
+          },
+          "part_2_cue_card": {
+            "topic": "Describe a time when you were asked to give your opinion in a questionnaire or survey.",
+            "prompt": "You should say: what the questionnaire/survey was about, why you were asked to give your opinions, what opinions you gave, and explain how you felt about giving your opinions in this questionnaire/survey.",
+            "preparation_time": "1 minute",
+            "speaking_time": "1 to 2 minutes"
+          },
+          "part_3": {
+            "topics": [
+              {
+                "topic": "Asking questions",
+                "questions": [
+                  "What kinds of organisation want to find out about people's opinions?",
+                  "Do you think that questionnaires or surveys are good ways of finding out people's opinions?",
+                  "What reasons might people have for not wanting to give their opinions?"
+                ]
+              },
+              {
+                "topic": "Questionnaires in school",
+                "questions": [
+                  "Do you think it would be a good idea for schools to ask students their opinions about lessons?",
+                  "What would the advantages for schools be if they asked students their opinions?",
+                  "Would there be any disadvantages in asking students' opinions?"
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "test_number": 2,
+          "part_1": {
+            "topic": "Newspapers and Magazines",
+            "questions": [
+              "Which magazines and newspapers do you read? [Why?]",
+              "What kinds of article are you most interested in? [Why?]",
+              "Have you ever read a newspaper or magazine in a foreign language? [When/Why?]",
+              "Do you think reading a newspaper or magazine in a foreign language is a good way to learn the language? [Why/Why not?]"
+            ]
+          },
+          "part_2_cue_card": {
+            "topic": "Describe a restaurant that you enjoyed going to.",
+            "prompt": "You should say: where the restaurant was, why you chose this restaurant, what type of food you ate in this restaurant, and explain why you enjoyed eating in this restaurant.",
+            "preparation_time": "1 minute",
+            "speaking_time": "1 to 2 minutes"
+          },
+          "part_3": {
+            "topics": [
+              {
+                "topic": "Restaurants",
+                "questions": [
+                  "Why do you think people go to restaurants when they want to celebrate something?",
+                  "Which are more popular in your country: fast food restaurants or traditional restaurants? Why do you think that is?",
+                  "Some people say that food in an expensive restaurant is always better than food in a cheap restaurant - would you agree?"
+                ]
+              },
+              {
+                "topic": "Producing food",
+                "questions": [
+                  "Do you think there will be a greater choice of food available in shops in the future, or will there be less choice?",
+                  "What effects has modern technology had on the way food is produced?",
+                  "How important is it for a country to be able to grow all the food it needs, without importing any from other countries?"
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "test_number": 3,
+          "part_1": {
+            "topic": "Flowers",
+            "questions": [
+              "Do you like to have flowers in your home? [Why/Why not?]",
+              "Where would you go to buy flowers? [Why?]",
+              "On what occasions would you give someone flowers?",
+              "Are flowers important in your culture? [Why/Why not?]"
+            ]
+          },
+          "part_2_cue_card": {
+            "topic": "Describe a meeting you remember going to at work, college or school.",
+            "prompt": "You should say: when and where the meeting was held, who was at the meeting, what the people at the meeting talked about, and explain why you remember going to this meeting.",
+            "preparation_time": "1 minute",
+            "speaking_time": "1 to 2 minutes"
+          },
+          "part_3": {
+            "topics": [
+              {
+                "topic": "Going to meetings",
+                "questions": [
+                  "What are the different types of meeting that people often go to?",
+                  "Some people say that no-one likes to go to meetings - what do you think?",
+                  "Why can it sometimes be important to go to meetings?"
+                ]
+              },
+              {
+                "topic": "International meetings",
+                "questions": [
+                  "Why do you think world leaders often have meetings together?",
+                  "What possible difficulties might be involved in organising meetings between world leaders?",
+                  "Do you think that meetings between international leaders will become more frequent in the future? Or will there be less need for world leaders to meet?"
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "test_number": 4,
+          "part_1": {
+            "topic": "Television",
+            "questions": [
+              "How often do you watch television? [Why/Why not?]",
+              "Which television channel do you usually watch? [Why?]",
+              "Do you enjoy the advertisements on television? [Why/Why not?]",
+              "Do you think most programmes on television are good? [Why/Why not?]"
+            ]
+          },
+          "part_2_cue_card": {
+            "topic": "Describe a friend of your family you remember from your childhood.",
+            "prompt": "You should say: who the person was, how your family knew this person, how often this person visited your family, and explain why you remember this person.",
+            "preparation_time": "1 minute",
+            "speaking_time": "1 to 2 minutes"
+          },
+          "part_3": {
+            "topics": [
+              {
+                "topic": "Friendship",
+                "questions": [
+                  "What do you think makes someone a good friend to a whole family?",
+                  "Do you think we meet different kinds of friend at different stages of our lives? In what ways are these types of friend different?",
+                  "How easy is it to make friends with people from a different age group?"
+                ]
+              },
+              {
+                "topic": "Influence of friends",
+                "questions": [
+                  "Do you think it is possible to be friends with someone if you never meet them in person? Is this real friendship?",
+                  "What kind of influence can friends have on our lives?",
+                  "How important would you say it is to have friends from different cultures?"
+                ]
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "book": "Cambridge IELTS 9",
+      "tests": [
+        {
+          "test_number": 1,
+          "part_1": {
+            "topic": "Games",
+            "questions": [
+              "What games are popular in your country? [Why?]",
+              "Do you play any games? [Why/Why not?]",
+              "How do people learn to play games in your country?",
+              "Do you think it's important for people to play games? [Why/Why not?]"
+            ]
+          },
+          "part_2_cue_card": {
+            "topic": "Describe an open-air or street market which you enjoyed visiting.",
+            "prompt": "You should say: where the market is, what the market sells, how big the market is, and explain why you enjoyed visiting this market.",
+            "preparation_time": "1 minute",
+            "speaking_time": "1 to 2 minutes"
+          },
+          "part_3": {
+            "topics": [
+              {
+                "topic": "Shopping at markets",
+                "questions": [
+                  "Do people in your country enjoy going to open-air markets that sell things like food or clothes or old objects?",
+                  "Which type of market is more popular? Why?",
+                  "Do you think markets are more suitable places for selling certain types of things? Which ones? Why do you think this is?",
+                  "Do you think young people feel the same about shopping at markets as older people? Why is that?"
+                ]
+              },
+              {
+                "topic": "Shopping in general",
+                "questions": [
+                  "What do you think are the advantages of buying things from shops rather than markets?",
+                  "How does advertising influence what people choose to buy? Is this true for everyone?",
+                  "Do you think that any recent changes in the way people live have affected general shopping habits? Why is this?"
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "test_number": 2,
+          "part_1": {
+            "topic": "Giving gifts",
+            "questions": [
+              "When do people give gifts or presents in your country?",
+              "Do you ever take a gift when you visit someone in their home? [Why/Why not?]",
+              "When did you last receive a gift? [What was it?]",
+              "Do you enjoy looking for gifts for people? [Why/Why not?]"
+            ]
+          },
+          "part_2_cue_card": {
+            "topic": "Describe something you did that was new or exciting.",
+            "prompt": "You should say: what you did, where and when you did this, who you shared the activity with, and explain why this activity was new or exciting for you.",
+            "preparation_time": "1 minute",
+            "speaking_time": "1 to 2 minutes"
+          },
+          "part_3": {
+            "topics": [
+              {
+                "topic": "Doing new things",
+                "questions": [
+                  "Why do you think some people like doing new things?",
+                  "What problems can people have when they try new activities for the first time?",
+                  "Do you think it's best to do new things on your own or with other people? Why?"
+                ]
+              },
+              {
+                "topic": "Learning new things",
+                "questions": [
+                  "What kinds of things do children learn to do when they are very young? How important are these things?",
+                  "Do you think children and adults learn to do new things in the same way? How is their learning style different?",
+                  "Some people say that it is more important to be able to learn new things now than it was in the past. Do you agree or disagree with that? Why?"
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "test_number": 3,
+          "part_1": {
+            "topic": "Telephoning",
+            "questions": [
+              "How often do you make telephone calls? [Why/Why not?]",
+              "Who do you spend most time talking to on the telephone? [Why?]",
+              "When do you think you'll next make a telephone call? [Why?]",
+              "Do you sometimes prefer to send a text message instead of telephoning? [Why/Why not?]"
+            ]
+          },
+          "part_2_cue_card": {
+            "topic": "Describe a journey [e.g. by car, plane, boat] that you remember well.",
+            "prompt": "You should say: where you went, how you travelled, why you went on the journey, and explain why you remember this journey well.",
+            "preparation_time": "1 minute",
+            "speaking_time": "1 to 2 minutes"
+          },
+          "part_3": {
+            "topics": [
+              {
+                "topic": "Reasons for daily travel",
+                "questions": [
+                  "Why do people need to travel every day?",
+                  "What problems can people have when they are on their daily journey, for example to work or school? Why is this?",
+                  "Some people say that daily journeys like these will not be so common in the future. Do you agree or disagree? Why?"
+                ]
+              },
+              {
+                "topic": "Benefits of international travel",
+                "questions": [
+                  "What do you think people can learn from travelling to other countries? Why?",
+                  "Can travel make a positive difference to the economy of a country? How?",
+                  "Do you think a society can benefit if its members have experience of travelling to other countries? In what ways?"
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "test_number": 4,
+          "part_1": {
+            "topic": "Bicycles",
+            "questions": [
+              "How popular are bicycles in your home town? [Why?]",
+              "How often do you ride a bicycle? [Why/Why not?]",
+              "Do you think that bicycles are suitable for all ages? [Why/Why not?]",
+              "What are the advantages of a bicycle compared to a car? [Why?]"
+            ]
+          },
+          "part_2_cue_card": {
+            "topic": "Describe a person who has done a lot of work to help people.",
+            "prompt": "You should say: who this person is/was, where this person lives/lived, what he/she has done to help people, and explain how you know about this person.",
+            "preparation_time": "1 minute",
+            "speaking_time": "1 to 2 minutes"
+          },
+          "part_3": {
+            "topics": [
+              {
+                "topic": "Helping other people in the community",
+                "questions": [
+                  "What are some of the ways people can help others in the community? Which is most important?",
+                  "Why do you think some people like to help other people?",
+                  "Some people say that people help others in the community more now than they did in the past. Do you agree or disagree? Why?"
+                ]
+              },
+              {
+                "topic": "Community Services",
+                "questions": [
+                  "What types of services, such as libraries or health centres, are available to the people who live in your area? Do you think there are enough of them?",
+                  "Which groups of people generally need most support in a community? Why?",
+                  "Who do you think should pay for the services that are available to the people in a community? Should it be the government or individual people?"
+                ]
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "book": "Cambridge IELTS 10",
+      "tests": [
+        {
+          "test_number": 1,
+          "part_1": {
+            "topic": "Weekends",
+            "questions": [
+              "How do you usually spend your weekends? [Why?]",
+              "Which is your favourite part of the weekend? [Why?]",
+              "Do you think your weekends are long enough? [Why/Why not?]",
+              "How important do you think it is to have free time at the weekends? [Why?]"
+            ]
+          },
+          "part_2_cue_card": {
+            "topic": "Describe someone you know who does something well.",
+            "prompt": "You should say: who this person is, how you know this person, what they do well, and explain why you think this person is so good at doing this.",
+            "preparation_time": "1 minute",
+            "speaking_time": "1 to 2 minutes"
+          },
+          "part_3": {
+            "topics": [
+              {
+                "topic": "Skills and abilities",
+                "questions": [
+                  "What skills and abilities do people most want to have today? Why?",
+                  "Which skills should children learn at school? Are there any skills which they should learn at home? What are they?",
+                  "Which skills do you think will be important in the future? Why?"
+                ]
+              },
+              {
+                "topic": "Salaries for skilled people",
+                "questions": [
+                  "Which kinds of jobs have the highest salaries in your country? Why is this?",
+                  "Are there any other jobs that you think should have high salaries? Why do you think that?",
+                  "Some people say it would be better for society if everyone got the same salary. What do you think about that? Why?"
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "test_number": 2,
+          "part_1": {
+            "topic": "Music",
+            "questions": [
+              "What types of music do you like to listen to? [Why?]",
+              "At what times of day do you like to listen to music? [Why?]",
+              "Did you learn to play a musical instrument when you were a child? [Why/Why not?]",
+              "Do you think all children should learn to play a musical instrument? [Why/Why not?]"
+            ]
+          },
+          "part_2_cue_card": {
+            "topic": "Describe a shop near where you live that you sometimes use.",
+            "prompt": "You should say: what sorts of product or service it sells, what the shop looks like, where it is located, and explain why you use this shop.",
+            "preparation_time": "1 minute",
+            "speaking_time": "1 to 2 minutes"
+          },
+          "part_3": {
+            "topics": [
+              {
+                "topic": "Local business",
+                "questions": [
+                  "What types of local business are there in your neighbourhood? Are there any restaurants, shops or dentists for example?",
+                  "Do you think local businesses are important for a neighbourhood? In what way?",
+                  "How do large shopping malls and commercial centres affect small local businesses? Why do you think that is?"
+                ]
+              },
+              {
+                "topic": "People and business",
+                "questions": [
+                  "Why do some people want to start their own business?",
+                  "Are there any disadvantages to running a business? Which is the most serious?",
+                  "What are the most important qualities that a good business person needs? Why is that?"
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "test_number": 3,
+          "part_1": {
+            "topic": "Travel",
+            "questions": [
+              "Do you enjoy travelling? [Why/Why not?]",
+              "Have you done much travelling? [Why/Why not?]",
+              "Do you think it's better to travel alone or with other people? [Why?]",
+              "Where would you like to travel in the future? [Why?]"
+            ]
+          },
+          "part_2_cue_card": {
+            "topic": "Describe a child that you know.",
+            "prompt": "You should say: who this child is and how often you see him or her, how old this child is, what he or she is like, and explain what you feel about this child.",
+            "preparation_time": "1 minute",
+            "speaking_time": "1 to 2 minutes"
+          },
+          "part_3": {
+            "topics": [
+              {
+                "topic": "Relationships between parents and children",
+                "questions": [
+                  "How much time do children spend with their parents in your country? Do you think that is enough?",
+                  "How important do you think spending time together is for the relationships between parents and children? Why?",
+                  "Have relationships between parents and children changed in recent years? Why do you think that is?"
+                ]
+              },
+              {
+                "topic": "Children's free-time activities",
+                "questions": [
+                  "What are the most popular free-time activities with children today?",
+                  "Do you think the free-time activities children do today are good for their health? Why is that?",
+                  "How do you think children's activities will change in the future? Will this be a positive change?"
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "test_number": 4,
+          "part_1": {
+            "topic": "School",
+            "questions": [
+              "Did you go to secondary/high school near to where you lived? [Why/Why not?]",
+              "What did you like about your secondary/high school? [Why?]",
+              "Tell me about anything you didn't like at your school.",
+              "How do you think your school could be improved? [Why/Why not?]"
+            ]
+          },
+          "part_2_cue_card": {
+            "topic": "Describe something you don't have now but would really like to own in the future.",
+            "prompt": "You should say: what this thing is, how long you have wanted to own it, where you first saw it, and explain why you would like to own it.",
+            "preparation_time": "1 minute",
+            "speaking_time": "1 to 2 minutes"
+          },
+          "part_3": {
+            "topics": [
+              {
+                "topic": "Owning things",
+                "questions": [
+                  "What types of things do young people in your country most want to own today? Why is this?",
+                  "Why do some people feel they need to own things?",
+                  "Do you think that owning lots of things makes people happy? Why?"
+                ]
+              },
+              {
+                "topic": "Salaries for skilled people",
+                "questions": [
+                  "Do you think television and films can make people want to get new possessions? Why do they have this effect?",
+                  "Are there any benefits to society of people wanting to get new possessions? Why do you think this is?",
+                  "Do you think people will consider that having lots of possessions is a sign of success in the future? Why?"
+                ]
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "book": "Cambridge IELTS 11 Academic",
+      "tests": [
+        {
+          "test_number": 1,
+          "part_1": {
+            "topic": "Food and cooking",
+            "questions": [
+              "What sorts of food do you like eating most? [Why?]",
+              "Who normally does the cooking in your home? [Why/Why not?]",
+              "Do you watch cookery programmes on TV? [Why/Why not?]",
+              "In general, do you prefer eating out or eating at home? [Why?]"
+            ]
+          },
+          "part_2_cue_card": {
+            "topic": "Describe a house/apartment that someone you know lives in.",
+            "prompt": "You should say: whose house/apartment this is, where the house/apartment is, what it looks like inside, and explain what you like or dislike about this person's house/apartment.",
+            "preparation_time": "1 minute",
+            "speaking_time": "1 to 2 minutes"
+          },
+          "part_3": {
+            "topics": [
+              {
+                "topic": "Different types of home",
+                "questions": [
+                  "What kinds of home are most popular in your country? Why is this?",
+                  "What do you think are the advantages of living in a house rather than an apartment?",
+                  "Do you think that everyone would like to live in a larger home? Why is that?"
+                ]
+              },
+              {
+                "topic": "Finding a place to live",
+                "questions": [
+                  "How easy is it to find a place to live in your country?",
+                  "Do you think it's better to rent or to buy a place to live in? Why?",
+                  "Do you agree that there is a right age for young adults to stop living with their parents? Why is that?"
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "test_number": 2,
+          "part_1": {
+            "topic": "Friends",
+            "questions": [
+              "How often do you go out with friends? [Why/Why not?]",
+              "Tell me about your best friend at school.",
+              "How friendly are you with your neighbours? [Why/Why not?]",
+              "Which is more important to you, friends or family? [Why?]"
+            ]
+          },
+          "part_2_cue_card": {
+            "topic": "Describe a writer you would like to meet.",
+            "prompt": "You should say: who the writer is, what you know about this writer already, what you would like to find out about him/her, and explain why you would like to meet this writer.",
+            "preparation_time": "1 minute",
+            "speaking_time": "1 to 2 minutes"
+          },
+          "part_3": {
+            "topics": [
+              {
+                "topic": "Reading and children",
+                "questions": [
+                  "What kinds of book are most popular with children in your country? Why do you think that is?",
+                  "Why do you think some children do not read books very often?",
+                  "How do you think children can be encouraged to read more?"
+                ]
+              },
+              {
+                "topic": "Reading for different purposes",
+                "questions": [
+                  "Are there any occasions when reading at speed is a useful skill to have? What are they?",
+                  "Are there any jobs where people need to read a lot? What are they?",
+                  "Do you think that reading novels is more interesting than reading factual books? Why is that?"
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "test_number": 3,
+          "part_1": {
+            "topic": "Photographs",
+            "questions": [
+              "What type of photos do you like taking? [Why/Why not?]",
+              "What do you do with photos you take? [Why/Why not?]",
+              "When you visit other places, do you take photos or buy postcards? [Why/Why not?]",
+              "Do you like people taking photos of you? [Why/Why not?]"
+            ]
+          },
+          "part_2_cue_card": {
+            "topic": "Describe a day when you thought the weather was perfect.",
+            "prompt": "You should say: where you were on this day, what the weather was like on this day, what you did during the day, and explain why you thought the weather was perfect on this day.",
+            "preparation_time": "1 minute",
+            "speaking_time": "1 to 2 minutes"
+          },
+          "part_3": {
+            "topics": [
+              {
+                "topic": "Types of weather",
+                "questions": [
+                  "What types of weather do people in your country dislike most? Why is that?",
+                  "What jobs can be affected by different weather conditions? Why?",
+                  "Are there any important festivals in your country that celebrate a season or type of weather?"
+                ]
+              },
+              {
+                "topic": "Weather forecasts",
+                "questions": [
+                  "How important do you think it is for everyone to check what the next day's weather will be? Why?",
+                  "What is the best way to get accurate information about the weather?",
+                  "How easy or difficult is it to predict the weather in your country? Why is that?"
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "test_number": 4,
+          "part_1": {
+            "topic": "Names",
+            "questions": [
+              "How did your parents choose your name(s)?",
+              "Does your name have any special meaning?",
+              "Is your name common or unusual in your country?",
+              "If you could change your name, would you? [Why/Why not?]"
+            ]
+          },
+          "part_2_cue_card": {
+            "topic": "Describe a TV documentary you watched that was particularly interesting.",
+            "prompt": "You should say: what the documentary was about, why you decided to watch it, what you learnt during the documentary, and explain why the TV documentary was particularly interesting.",
+            "preparation_time": "1 minute",
+            "speaking_time": "1 to 2 minutes"
+          },
+          "part_3": {
+            "topics": [
+              {
+                "topic": "Different types of TV programmes",
+                "questions": [
+                  "What are the most popular kinds of TV programmes in your country? Why is this?",
+                  "Do you think there are too many game shows on TV nowadays? Why?",
+                  "Do you think TV is the main way for people to get the news in your country? What other ways are there?"
+                ]
+              },
+              {
+                "topic": "TV advertising",
+                "questions": [
+                  "What types of products are advertised most often on TV?",
+                  "Do you think that people pay attention to adverts on TV? Why do you think that is?",
+                  "How important are regulations on TV advertising?"
+                ]
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "book": "Cambridge IELTS 11 General Training",
+      "tests": [
+        {
+          "test_number": 1,
+          "part_1": {
+            "topic": "Food and cooking",
+            "questions": [
+              "What sorts of food do you like eating most? [Why?]",
+              "Who normally does the cooking in your home? [Why/Why not?]",
+              "Do you watch cookery programmes on TV? [Why/Why not?]",
+              "In general, do you prefer eating out or eating at home? [Why?]"
+            ]
+          },
+          "part_2_cue_card": {
+            "topic": "Describe a house/apartment that someone you know lives in.",
+            "prompt": "You should say: whose house/apartment this is, where the house/apartment is, what it looks like inside, and explain what you like or dislike about this person's house/apartment.",
+            "preparation_time": "1 minute",
+            "speaking_time": "1 to 2 minutes"
+          },
+          "part_3": {
+            "topics": [
+              {
+                "topic": "Different types of home",
+                "questions": [
+                  "What kinds of home are most popular in your country? Why is this?",
+                  "What do you think are the advantages of living in a house rather than an apartment?",
+                  "Do you think that everyone would like to live in a larger home? Why is that?"
+                ]
+              },
+              {
+                "topic": "Finding a place to live",
+                "questions": [
+                  "How easy is it to find a place to live in your country?",
+                  "Do you think it's better to rent or to buy a place to live in? Why?",
+                  "Do you agree that there is a right age for young adults to stop living with their parents? Why is that?"
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "test_number": 2,
+          "part_1": {
+            "topic": "Friends",
+            "questions": [
+              "How often do you go out with friends? [Why/Why not?]",
+              "Tell me about your best friend at school.",
+              "How friendly are you with your neighbours? [Why/Why not?]",
+              "Which is more important to you, friends or family? [Why?]"
+            ]
+          },
+          "part_2_cue_card": {
+            "topic": "Describe a writer you would like to meet.",
+            "prompt": "You should say: who the writer is, what you know about this writer already, what you would like to find out about him/her, and explain why you would like to meet this writer.",
+            "preparation_time": "1 minute",
+            "speaking_time": "1 to 2 minutes"
+          },
+          "part_3": {
+            "topics": [
+              {
+                "topic": "Reading and children",
+                "questions": [
+                  "What kinds of book are most popular with children in your country? Why do you think that is?",
+                  "Why do you think some children do not read books very often?",
+                  "How do you think children can be encouraged to read more?"
+                ]
+              },
+              {
+                "topic": "Reading for different purposes",
+                "questions": [
+                  "Are there any occasions when reading at speed is a useful skill to have? What are they?",
+                  "Are there any jobs where people need to read a lot? What are they?",
+                  "Do you think that reading novels is more interesting than reading factual books? Why is that?"
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "test_number": 3,
+          "part_1": {
+            "topic": "Photographs",
+            "questions": [
+              "What type of photos do you like taking? [Why/Why not?]",
+              "What do you do with photos you take? [Why/Why not?]",
+              "When you visit other places, do you take photos or buy postcards? [Why/Why not?]",
+              "Do you like people taking photos of you? [Why/Why not?]"
+            ]
+          },
+          "part_2_cue_card": {
+            "topic": "Describe a day when you thought the weather was perfect.",
+            "prompt": "You should say: where you were on this day, what the weather was like on this day, what you did during the day, and explain why you thought the weather was perfect on this day.",
+            "preparation_time": "1 minute",
+            "speaking_time": "1 to 2 minutes"
+          },
+          "part_3": {
+            "topics": [
+              {
+                "topic": "Types of weather",
+                "questions": [
+                  "What types of weather do people in your country dislike most? Why is that?",
+                  "What jobs can be affected by different weather conditions? Why?",
+                  "Are there any important festivals in your country that celebrate a season or type of weather?"
+                ]
+              },
+              {
+                "topic": "Weather forecasts",
+                "questions": [
+                  "How important do you think it is for everyone to check what the next day's weather will be? Why?",
+                  "What is the best way to get accurate information about the weather?",
+                  "How easy or difficult is it to predict the weather in your country? Why is that?"
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "test_number": 4,
+          "part_1": {
+            "topic": "Names",
+            "questions": [
+              "How did your parents choose your name(s)?",
+              "Does your name have any special meaning?",
+              "Is your name common or unusual in your country?",
+              "If you could change your name, would you? [Why/Why not?]"
+            ]
+          },
+          "part_2_cue_card": {
+            "topic": "Describe a TV documentary you watched that was particularly interesting.",
+            "prompt": "You should say: what the documentary was about, why you decided to watch it, what you learnt during the documentary, and explain why the TV documentary was particularly interesting.",
+            "preparation_time": "1 minute",
+            "speaking_time": "1 to 2 minutes"
+          },
+          "part_3": {
+            "topics": [
+              {
+                "topic": "Different types of TV programmes",
+                "questions": [
+                  "What are the most popular kinds of TV programmes in your country? Why is this?",
+                  "Do you think there are too many game shows on TV nowadays? Why?",
+                  "Do you think TV is the main way for people to get the news in your country? What other ways are there?"
+                ]
+              },
+              {
+                "topic": "TV advertising",
+                "questions": [
+                  "What types of products are advertised most often on TV?",
+                  "Do you think that people pay attention to adverts on TV? Why do you think that is?",
+                  "How important are regulations on TV advertising?"
+                ]
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "book": "Cambridge IELTS 12",
+      "tests": [
+        {
+          "test_number": 5,
+          "part_1": {
+            "topic": "Health",
+            "questions": [
+              "Is it important to you to eat healthy food? [Why?/Why not?]",
+              "If you catch a cold, what do you do to help you feel better? [Why?]",
+              "Do you pay attention to public information about health? [Why?/Why not?]",
+              "What could you do to have a healthier lifestyle?"
+            ]
+          },
+          "part_2_cue_card": {
+            "topic": "Describe a time when you had to wait for something or someone to arrive.",
+            "prompt": "You should say: what you were waiting for, how long you had to wait, why you had to wait, and explain how you felt while you were waiting.",
+            "preparation_time": "1 minute",
+            "speaking_time": "1 to 2 minutes"
+          },
+          "part_3": {
+            "topics": [
+              {
+                "topic": "Arriving early",
+                "questions": [
+                  "In what kinds of situations should people always arrive early?",
+                  "How important is it to arrive early in your country?",
+                  "How can modern technology help people to arrive early?"
+                ]
+              },
+              {
+                "topic": "Being patient",
+                "questions": [
+                  "What kinds of jobs require the most patience?",
+                  "Is it always better to be patient in work (or studies)?",
+                  "Do you agree or disagree that the older people are, the more patient they are?"
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "test_number": 6,
+          "part_1": {
+            "topic": "Songs and singing",
+            "questions": [
+              "Did you enjoy singing when you were younger? [Why?/Why not?]",
+              "How often do you sing now? [Why?]",
+              "Do you have a favourite song you like listening to? [Why?/Why not?]",
+              "How important is singing in your culture? [Why?]"
+            ]
+          },
+          "part_2_cue_card": {
+            "topic": "Describe a film/movie actor from your country who is very popular.",
+            "prompt": "You should say: who this actor is, what kinds of films/movies he/she acts in, what you know about this actor's life, and explain why this actor is so popular.",
+            "preparation_time": "1 minute",
+            "speaking_time": "1 to 2 minutes"
+          },
+          "part_3": {
+            "topics": [
+              {
+                "topic": "Watching films/movies",
+                "questions": [
+                  "What are the most popular types of films in your country?",
+                  "What is the difference between watching a film in the cinema and watching a film at home?",
+                  "Do you think cinemas will close in the future?"
+                ]
+              },
+              {
+                "topic": "Theatre",
+                "questions": [
+                  "How important is the theatre in your country's history?",
+                  "How strong a tradition is it today in your country to go to the theatre?",
+                  "Do you think the theatre should be run as a business or as a public service?"
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "test_number": 7,
+          "part_1": {
+            "topic": "Clothes",
+            "questions": [
+              "Where do you buy most of your clothes? [Why?]",
+              "How often do you buy new clothes for yourself? [Why?]",
+              "How do you decide which clothes to buy? [Why?]",
+              "Have the kinds of clothes you like changed in recent years? [Why?/Why not?]"
+            ]
+          },
+          "part_2_cue_card": {
+            "topic": "Describe an interesting discussion you had about how you spend your money.",
+            "prompt": "You should say: who you had the discussion with, why you discussed this topic, what the result of the discussion was, and explain why this discussion was interesting for you.",
+            "preparation_time": "1 minute",
+            "speaking_time": "1 to 2 minutes"
+          },
+          "part_3": {
+            "topics": [
+              {
+                "topic": "Money and young people",
+                "questions": [
+                  "Why do some parents give their children money to spend each week?",
+                  "Do you agree that schools should teach children how to manage money?",
+                  "Do you think it is a good idea for students to earn money while studying?"
+                ]
+              },
+              {
+                "topic": "Money and society",
+                "questions": [
+                  "Do you think it is true that in today's society money cannot buy happiness?",
+                  "What disadvantages are there in a society where the gap between rich and poor is very large?",
+                  "Do you think richer countries have a responsibility to help poorer countries?"
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "test_number": 8,
+          "part_1": {
+            "topic": "Art",
+            "questions": [
+              "Did you enjoy doing art lessons when you were a child? [Why?/Why not?]",
+              "Do you ever draw or paint pictures now? [Why?/Why not?]",
+              "When was the last time you went to an art gallery or exhibition? [Why?]",
+              "What kind of pictures do you like having in your home? [Why?]"
+            ]
+          },
+          "part_2_cue_card": {
+            "topic": "Describe a time when you visited a friend or family member at their workplace.",
+            "prompt": "You should say: who you visited, where this person worked, why you visited this person's workplace, and explain how you felt about visiting this person's workplace.",
+            "preparation_time": "1 minute",
+            "speaking_time": "1 to 2 minutes"
+          },
+          "part_3": {
+            "topics": [
+              {
+                "topic": "Different kinds of workplaces",
+                "questions": [
+                  "What things make an office comfortable to work in?",
+                  "Why do some people prefer to work outdoors?",
+                  "Do you agree that the building people work in is more important than the colleagues they work with?"
+                ]
+              },
+              {
+                "topic": "The importance of work",
+                "questions": [
+                  "What would life be like if people didn't have to work?",
+                  "Are all jobs of equal importance?",
+                  "Why do some people become workaholics?"
+                ]
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "book": "Cambridge IELTS 13",
+      "tests": [
+        {
+          "test_number": 1,
+          "part_1": {
+            "topic": "Television programmes",
+            "questions": [
+              "Where do you usually watch TV programmes/shows? [Why?/Why not?]",
+              "What's your favourite TV programme/show? [Why?]",
+              "Are there any programmes/shows you don't like watching? [Why?/Why not?]",
+              "Do you think you will watch more TV or fewer TV programmes/shows in the future? [Why?/Why not?]"
+            ]
+          },
+          "part_2_cue_card": {
+            "topic": "Describe someone you know who has started a business.",
+            "prompt": "You should say: who this person is, what work this person does, why this person decided to start a business, and explain whether you would like to do the same kind of work as this person.",
+            "preparation_time": "1 minute",
+            "speaking_time": "1 to 2 minutes"
+          },
+          "part_3": {
+            "topics": [
+              {
+                "topic": "Choosing work",
+                "questions": [
+                  "What kinds of jobs do young people not want to do in your country?",
+                  "Who is best at advising young people about choosing a job: teachers or parents?",
+                  "Is money always the most important thing when choosing a job?"
+                ]
+              },
+              {
+                "topic": "Work-Life balance",
+                "questions": [
+                  "Do you agree that many people nowadays are under pressure to work longer hours and take less holiday?",
+                  "What is the impact on society of people having a poor work-life balance?",
+                  "Could you recommend some effective strategies for governments and employers to ensure people have a good work-life balance?"
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "test_number": 2,
+          "part_1": {
+            "topic": "Age",
+            "questions": [
+              "Are you happy to be the age you are now? [Why/Why not?]",
+              "When you were a child, did you think a lot about your future? [Why/Why not?]",
+              "Do you think you have changed as you have got older? [Why/Why not?]",
+              "What will be different about your life in the future? [Why?]"
+            ]
+          },
+          "part_2_cue_card": {
+            "topic": "Describe a time when you started using a new technological device (e.g. a new computer or phone).",
+            "prompt": "You should say: what device you started using, why you started using this device, how easy or difficult it was to use, and explain how helpful this device was to you.",
+            "preparation_time": "1 minute",
+            "speaking_time": "1 to 2 minutes"
+          },
+          "part_3": {
+            "topics": [
+              {
+                "topic": "Technology and education",
+                "questions": [
+                  "What is the best age for children to start computer lessons?",
+                  "Do you think that schools should use more technology to help children learn?",
+                  "Do you agree or disagree that computers will replace teachers one day?"
+                ]
+              },
+              {
+                "topic": "Technology and society",
+                "questions": [
+                  "How much has technology improved how we communicate with each other?",
+                  "Do you agree that there are still many more major technological innovations to be made?",
+                  "Could you suggest some reasons why some people are deciding to reduce their use of technology?"
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "test_number": 3,
+          "part_1": {
+            "topic": "Money",
+            "questions": [
+              "When you go shopping, do you prefer to pay for things in cash or by card? [Why?]",
+              "Do you ever save money to buy special things? [Why/Why not?]",
+              "Would you ever take a job which had low pay? [Why/Why not?]",
+              "Would winning a lot of money make a big difference to your life? [Why/Why not?]"
+            ]
+          },
+          "part_2_cue_card": {
+            "topic": "Describe an interesting discussion you had as part of your work or studies.",
+            "prompt": "You should say: what the subject of the discussion was, who you discussed the subject with, what opinions were expressed, and explain why you found the discussion interesting.",
+            "preparation_time": "1 minute",
+            "speaking_time": "1 to 2 minutes"
+          },
+          "part_3": {
+            "topics": [
+              {
+                "topic": "Discussing problems with others",
+                "questions": [
+                  "Why is it good to discuss problems with other people?",
+                  "Do you think that it's better to talk to friends and not family about problems?",
+                  "Is it always a good idea to tell lots of people about a problem?"
+                ]
+              },
+              {
+                "topic": "Communication skills at work",
+                "questions": [
+                  "Which communication skills are most important when taking part in meetings with colleagues?",
+                  "What are the possible effects of poor written communication skills at work?",
+                  "What do you think will be the future impact of technology on communication in the workplace?"
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "test_number": 4,
+          "part_1": {
+            "topic": "Animals",
+            "questions": [
+              "Are there many animals or birds where you live? [Why/Why not?]",
+              "How often do you watch programmes or read articles about wild animals? [Why?]",
+              "Have you ever been to a zoo or a wildlife park? [Why/Why not?]",
+              "Would you like to have a job working with animals? [Why/Why not?]"
+            ]
+          },
+          "part_2_cue_card": {
+            "topic": "Describe a website you use that helps you a lot in your work or studies.",
+            "prompt": "You should say: what the website is, how often you use the website, what information the website gives you, and explain how your work or studies would change if this website didn't exist.",
+            "preparation_time": "1 minute",
+            "speaking_time": "1 to 2 minutes"
+          },
+          "part_3": {
+            "topics": [
+              {
+                "topic": "The internet",
+                "questions": [
+                  "Why do some people find the internet addictive?",
+                  "What would the world be like without the internet?",
+                  "Do you think that the way people use the internet may change in the future?"
+                ]
+              },
+              {
+                "topic": "Social media websites",
+                "questions": [
+                  "What are the ways that social media can be used for positive purposes?",
+                  "Why do some individuals post highly negative comments about other people on social media?",
+                  "Do you think that companies' main form of advertising will be via social media in the future?"
+                ]
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "book": "Cambridge IELTS 14",
+      "tests": [
+        {
+          "test_number": 1,
+          "part_1": {
+            "topic": "Future",
+            "questions": [
+              "What job would you like to have ten years from now? [Why?]",
+              "How useful will English be for your future? [Why/Why not?]",
+              "How much travelling do you hope to do in the future? [Why/Why not?]",
+              "How do you think your life will change in the future? [Why/Why not?]"
+            ]
+          },
+          "part_2_cue_card": {
+            "topic": "Describe a book that you enjoyed reading because you had to think a lot.",
+            "prompt": "You should say: what this book was, why you decided to read it, what reading this book made you think about, and explain why you enjoyed reading this book.",
+            "preparation_time": "1 minute",
+            "speaking_time": "1 to 2 minutes"
+          },
+          "part_3": {
+            "topics": [
+              {
+                "topic": "Children and reading",
+                "questions": [
+                  "What are the most popular types of children's books in your country?",
+                  "What are the benefits of parents reading books to their children?",
+                  "Should parents always let children choose the books they read?"
+                ]
+              },
+              {
+                "topic": "Electronic books",
+                "questions": [
+                  "How popular are electronic books in your country?",
+                  "What are the advantages of parents reading electronic books (compared to printed books)?",
+                  "Will electronic books ever completely replace printed books in the future?"
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "test_number": 2,
+          "part_1": {
+            "topic": "Social media",
+            "questions": [
+              "Which social media websites do you use?",
+              "How much time do you spend on social media sites? [Why/Why not?]",
+              "What kind of information about yourself have you put on social media? [Why/Why not?]",
+              "Is there anything you don't like about social media? [Why?]"
+            ]
+          },
+          "part_2_cue_card": {
+            "topic": "Describe something you liked very much which you bought for your home.",
+            "prompt": "You should say: what you bought, when and where you bought it, why you chose this particular thing, and explain why you liked it so much.",
+            "preparation_time": "1 minute",
+            "speaking_time": "1 to 2 minutes"
+          },
+          "part_3": {
+            "topics": [
+              {
+                "topic": "Creating a nice home",
+                "questions": [
+                  "Why do some people buy lots of things for their home?",
+                  "Do you think it is very expensive to make a home look nice?",
+                  "Why don't some people care about how their home looks?"
+                ]
+              },
+              {
+                "topic": "Different types of home",
+                "questions": [
+                  "In what ways is living in a flat/apartment better than living in a house?",
+                  "Do you think homes will look different in the future?",
+                  "Do you agree that the kinds of homes people prefer change as they get older?"
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "test_number": 3,
+          "part_1": {
+            "topic": "Neighbours",
+            "questions": [
+              "How often do you see your neighbours? [Why/Why not?]",
+              "Do you invite your neighbours to your home? [Why/Why not?]",
+              "Do you think you are a good neighbour? [Why/Why not?]",
+              "Has a neighbour ever helped you? [Why/Why not?]"
+            ]
+          },
+          "part_2_cue_card": {
+            "topic": "Describe a very difficult task that you succeeded in doing as part of your work or studies.",
+            "prompt": "You should say: what task you did, why this task was very difficult, how you worked on this task, and explain how you felt when you had successfully completed this task.",
+            "preparation_time": "1 minute",
+            "speaking_time": "1 to 2 minutes"
+          },
+          "part_3": {
+            "topics": [
+              {
+                "topic": "Difficult jobs",
+                "questions": [
+                  "What are the most difficult jobs that people do?",
+                  "Why do you think some people choose to do difficult jobs?",
+                  "Do you agree or disagree that all jobs are difficult sometimes?"
+                ]
+              },
+              {
+                "topic": "Personal and career success",
+                "questions": [
+                  "How important is it for everyone to have a goal in their personal life?",
+                  "Is it always necessary to work hard in order to achieve career success?",
+                  "Do you think that successful people are always happy people?"
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "test_number": 4,
+          "part_1": {
+            "topic": "Your neighbourhood",
+            "questions": [
+              "Do you like the neighbourhood you live in? [Why/Why not?]",
+              "What do you do in your neighbourhood in your free time? [Why/Why not?]",
+              "What new things would you like to have in your neighbourhood? [Why/Why not?]",
+              "Would you like to live in another neighbourhood in your town or city? [Why/Why not?]"
+            ]
+          },
+          "part_2_cue_card": {
+            "topic": "Describe a website you have bought something from.",
+            "prompt": "You should say: what the website is, what you bought from this website, how satisfied you were with what you bought, and explain what you liked and disliked about using this website.",
+            "preparation_time": "1 minute",
+            "speaking_time": "1 to 2 minutes"
+          },
+          "part_3": {
+            "topics": [
+              {
+                "topic": "Shopping online",
+                "questions": [
+                  "What kinds of things do people in your country often buy from online shops?",
+                  "Why has online shopping become so popular in many countries?",
+                  "What are some possible disadvantages of buying things from online shops?"
+                ]
+              },
+              {
+                "topic": "Online retail businesses",
+                "questions": [
+                  "Do you agree that the prices of all goods should be lower on internet shopping sites than in shops?",
+                  "Will large shopping malls continue to be popular, despite the growth of internet shopping?",
+                  "Do you think that some businesses (e.g. banks and travel agents) will only operate online in the future?"
+                ]
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "book": "Cambridge IELTS 15",
+      "tests": [
+        {
+          "test_number": 1,
+          "part_1": {
+            "topic": "Email",
+            "questions": [
+              "What kinds of emails do you receive about your work or studies?",
+              "Do you prefer to email, phone or text your friends? [Why?]",
+              "Do you reply to emails and messages as soon as you receive them? [Why/Why not?]",
+              "Are you happy to receive emails that are advertising things? [Why/Why not?]"
+            ]
+          },
+          "part_2_cue_card": {
+            "topic": "Describe a hotel that you know.",
+            "prompt": "You should say: where this hotel is, what this hotel looks like, what facilities this hotel has, and explain whether you think this is a nice hotel to stay in.",
+            "preparation_time": "1 minute",
+            "speaking_time": "1 to 2 minutes"
+          },
+          "part_3": {
+            "topics": [
+              {
+                "topic": "Staying in hotels",
+                "questions": [
+                  "What things are important when people are choosing a hotel?",
+                  "Why do some people not like staying in hotels?",
+                  "Do you think staying in a luxury hotel is a waste of money?"
+                ]
+              },
+              {
+                "topic": "Working in a hotel",
+                "questions": [
+                  "Do you think hotel work is a good career for life?",
+                  "How does working in a big hotel compare with working in a small hotel?",
+                  "What skills are needed to be a successful hotel manager?"
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "test_number": 2,
+          "part_1": {
+            "topic": "Languages",
+            "questions": [
+              "How many languages can you speak? [Why/Why not?]",
+              "How useful will English be to you in your future? [Why/Why not?]",
+              "What do you remember about learning languages at school? [Why/Why not?]",
+              "What do you think would be the hardest language for you to learn? [Why?]"
+            ]
+          },
+          "part_2_cue_card": {
+            "topic": "Describe a website that you bought something from.",
+            "prompt": "You should say: what the website is, what you bought from this website, how satisfied you were with what you bought, and explain what you liked or disliked about using this website.",
+            "preparation_time": "1 minute",
+            "speaking_time": "1 to 2 minutes"
+          },
+          "part_3": {
+            "topics": [
+              {
+                "topic": "Shopping online",
+                "questions": [
+                  "What kinds of things do people in your country often buy from online shops?",
+                  "Why do you think online shopping has become so popular nowadays?",
+                  "What are some possible disadvantages of buying things from online shops?"
+                ]
+              },
+              {
+                "topic": "The culture of consumerism",
+                "questions": [
+                  "Why do many people today keep buying things which they do not need?",
+                  "Do you believe the benefits of a consumer society outweigh the disadvantages?",
+                  "How possible is it to avoid the culture of consumerism?"
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "test_number": 3,
+          "part_1": {
+            "topic": "Swimming",
+            "questions": [
+              "Did you learn to swim when you were a child? [Why/Why not?]",
+              "How often do you go swimming now? [Why/Why not?]",
+              "What places are there for swimming where you live? [Why?]",
+              "Do you think it would be more enjoyable to go swimming outdoors or at an indoor pool? [Why?]"
+            ]
+          },
+          "part_2_cue_card": {
+            "topic": "Describe a famous business person that you know about.",
+            "prompt": "You should say: who this person is, what kind of business this person is involved in, what you know about this business person, and explain what you think of this business person.",
+            "preparation_time": "1 minute",
+            "speaking_time": "1 to 2 minutes"
+          },
+          "part_3": {
+            "topics": [
+              {
+                "topic": "Famous people today",
+                "questions": [
+                  "What kinds of people are most famous in your country today?",
+                  "Why are there so many stories about famous people in the news?",
+                  "Do you agree or disagree that many young people today want to be famous?"
+                ]
+              },
+              {
+                "topic": "Advantages of being famous",
+                "questions": [
+                  "Do you think it is easy for famous people to earn a lot of money?",
+                  "Why might famous people enjoy having fans?",
+                  "In what ways could famous people use their influence to do good things in the world?"
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "test_number": 4,
+          "part_1": {
+            "topic": "Jewellery",
+            "questions": [
+              "How often do you wear jewellery? [Why/Why not?]",
+              "What type of jewellery do you like best? [Why/Why not?]",
+              "When do people like to give jewellery in your country? [Why?]",
+              "Have you ever given jewellery to someone as a gift? [Why/Why not?]"
+            ]
+          },
+          "part_2_cue_card": {
+            "topic": "Describe an interesting TV programme you watched about a science topic.",
+            "prompt": "You should say: what science topic this TV programme was about, when you saw this TV programme, what you learnt from this TV programme about a science topic, and explain why you found this TV programme interesting.",
+            "preparation_time": "1 minute",
+            "speaking_time": "1 to 2 minutes"
+          },
+          "part_3": {
+            "topics": [
+              {
+                "topic": "Science and the public",
+                "questions": [
+                  "How interested are most people in your country in science?",
+                  "Why do you think children today might be better at science than their parents?",
+                  "How do you suggest the public can learn more about scientific developments?"
+                ]
+              },
+              {
+                "topic": "Scientific discoveries",
+                "questions": [
+                  "What do you think are the most important scientific discoveries in the last 100 years?",
+                  "Do you agree or disagree that there are no more major scientific discoveries left to make?",
+                  "Who should pay for scientific research - governments or private companies?"
+                ]
+              }
+            ]
+          }
+        }
+      ]
+    }
+  ],
+  "summary": {
+    "total_books": 16,
+    "total_tests": 68,
+    "total_part_1_questions": 276,
+    "total_part_2_cue_cards": 68,
+    "total_part_3_topics": 136
+  }
+}
