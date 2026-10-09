@@ -72,3 +72,42 @@ class Question(models.Model):
 
     def __str__(self):
         return self.question_text[:60]
+
+
+class TestSession(models.Model):
+    class Status(models.TextChoices):
+        IN_PROGRESS = "in_progress", "In progress"
+        COMPLETED = "completed", "Completed"
+        ABANDONED = "abandoned", "Abandoned"
+
+    user_id = models.CharField(max_length=64, db_index=True)
+    test = models.ForeignKey(Test, on_delete=models.PROTECT, related_name="sessions")
+    status = models.CharField(max_length=20, choices=Status.choices, default=Status.IN_PROGRESS)
+    steps = models.JSONField(default=list)
+    current_index = models.PositiveIntegerField(default=0)
+    started_at = models.DateTimeField(auto_now_add=True)
+    finished_at = models.DateTimeField(null=True, blank=True)
+
+    class Meta:
+        ordering = ["-started_at"]
+        indexes = [models.Index(fields=["user_id", "status"], name="ix_speaking_sess_user_status")]
+
+    def __str__(self):
+        return f"Session {self.pk} ({self.status})"
+
+
+class ResponseRecord(models.Model):
+    session = models.ForeignKey(TestSession, on_delete=models.CASCADE, related_name="responses")
+    step_index = models.PositiveIntegerField()
+    part_number = models.PositiveSmallIntegerField()
+    prompt_text = models.TextField()
+    answer_text = models.TextField(blank=True, default="")
+    audio_path = models.CharField(max_length=500, blank=True, default="")  # filled in Phase 4
+    created_at = models.DateTimeField(auto_now_add=True)
+
+    class Meta:
+        ordering = ["step_index"]
+        constraints = [
+            models.UniqueConstraint(fields=["session", "step_index"], name="uq_speaking_response_session_step"),
+        ]
+

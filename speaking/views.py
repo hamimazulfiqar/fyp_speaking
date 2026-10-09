@@ -1,12 +1,14 @@
-from django.db import connection
+from django.db import connection, transaction
 from django.db.models import Prefetch
 from django.shortcuts import get_object_or_404
+from django.utils import timezone
 from rest_framework.decorators import api_view, authentication_classes, permission_classes
 from rest_framework.permissions import AllowAny
 from rest_framework.response import Response
 
-from .models import Book, Part, Question, Test, Topic
-from .serializers import BookSerializer, TestDetailSerializer
+from .models import Book, Part, Question, ResponseRecord, Test, TestSession, Topic
+from .serializers import AnswerSerializer, BookSerializer, TestDetailSerializer
+from .session_service import build_steps, progress, session_payload, session_summary
 
 
 def full_test_queryset():
@@ -63,4 +65,90 @@ def random_test(request):
 @api_view(["GET"])
 def me(request):
     return Response({"user_id": request.user.id, "role": request.user.role})
+
+
+def _user_id(request):
+    return str(request.user.id)
+
+
+def _own_sessions(request):
+    return TestSession.objects.filter(user_id=_user_id(request))
+
+
+@api_view(["GET", "POST"])
+def sessions_collection(request):
+    if request.method == "GET":
+        sessions = _own_sessions(request).select_related("test__book")[:20]
+        return Response([session_summary(s) for s in sessions])
+
+    test_id = request.data.get("test_id") if hasattr(request.data, "get") else None
+    if test_id is not None:
+        try:
+            test_id = int(test_id)
+        except (TypeError, ValueError):
+            return Response({"detail": "test_id must be a number.", "code": "invalid_test_id"}, status=400)
+        test = Test.objects.select_related("book").filter(pk=test_id).first()
+    else:
+        test = Test.objects.select_related("book").order_by("?").first()
+    if test is None:
+        return Response({"detail": "Speaking test not found.", "code": "test_not_found"}, status=404)
+
+    steps = build_steps(test)
+    if not steps:
+        return Response({"detail": "This test has no content.", "code": "test_empty"}, status=404)
+
+    with transaction.atomic():
+        _own_sessions(request).filter(status=TestSession.Status.IN_PROGRESS).update(
+            status=TestSession.Status.ABANDONED, finished_at=timezone.now()
+        )
+        session = TestSession.objects.create(user_id=_user_id(request), test=test, steps=steps)
+    return Response(session_payload(session), status=201)
+
+
+@api_view(["GET"])
+def session_detail(request, session_id):
+    session = get_object_or_404(_own_sessions(request).select_related("test__book"), pk=session_id)
+    return Response(session_payload(session))
+
+
+@api_view(["POST"])
+def submit_answer(request, session_id):
+    serializer = AnswerSerializer(data=request.data)
+    serializer.is_valid(raise_exception=True)
+    data = serializer.validated_data
+    with transaction.atomic():
+        session = get_object_or_404(_own_sessions(request).select_for_update(), pk=session_id)
+        if session.status != TestSession.Status.IN_PROGRESS:
+            return Response({"detail": "This session is not active.", "code": "session_not_active"}, status=409)
+        if data["step_index"] != session.current_index or session.current_index >= len(session.steps):
+            return Response(
+                {"detail": "That is not the current step.", "code": "wrong_step", "current_index": session.current_index},
+                status=409,
+            )
+        step = session.steps[session.current_index]
+        ResponseRecord.objects.create(
+            session=session,
+            step_index=session.current_index,
+            part_number=step["part"],
+            prompt_text=step["text"],
+            answer_text=data.get("text", ""),
+        )
+        session.current_index += 1
+        session.save(update_fields=["current_index"])
+    return Response({"saved": True, **progress(session)}, status=201)
+
+
+@api_view(["POST"])
+def finish_session(request, session_id):
+    with transaction.atomic():
+        session = get_object_or_404(_own_sessions(request).select_for_update(), pk=session_id)
+        if session.status == TestSession.Status.ABANDONED:
+            return Response({"detail": "This session was abandoned.", "code": "session_abandoned"}, status=409)
+        if session.status == TestSession.Status.IN_PROGRESS:
+            session.status = TestSession.Status.COMPLETED
+            session.finished_at = timezone.now()
+            session.save(update_fields=["status", "finished_at"])
+    session = TestSession.objects.select_related("test__book").get(pk=session.pk)
+    return Response(session_payload(session))
+
 

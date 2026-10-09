@@ -46,3 +46,17 @@ Phase 2A complete.
 - [x] Git commit: accept only gateway requests (internal token) ✅
 
 Phase 2B complete in the service; the gateway route in fyp_root is Tanzeel's part.
+
+## Phase 3 Checklist
+- [x] Append TestSession and ResponseRecord models to speaking/models.py ✅
+- [x] Create speaking/session_service.py (build_steps, progress, session_summary, session_payload) ✅
+- [x] Create speaking/exceptions.py (api_exception_handler) ✅
+- [x] Configure EXCEPTION_HANDLER in config/settings.py ✅
+- [x] Add AnswerSerializer to speaking/serializers.py ✅
+- [x] Add session endpoints to speaking/views.py & speaking/urls.py ✅
+- [x] Run makemigrations speaking (0002), verify sqlmigrate, apply migrate speaking ✅
+- [x] Verify all 10 checks via tmp_verify.py (PASS 1-10) and clean up test rows & script ✅
+- [x] Git commit: Speaking service: test sessions and answers ✅
+
+Phase 3 complete.
+

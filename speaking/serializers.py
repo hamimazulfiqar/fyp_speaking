@@ -57,3 +57,10 @@ class BookSerializer(serializers.ModelSerializer):
     class Meta:
         model = Book
         fields = ["id", "book_name", "tests"]
+
+
+class AnswerSerializer(serializers.Serializer):
+    step_index = serializers.IntegerField(min_value=0)
+    text = serializers.CharField(required=False, allow_blank=True, max_length=5000)
+
+
