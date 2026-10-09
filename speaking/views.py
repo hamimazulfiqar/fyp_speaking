@@ -1,7 +1,8 @@
 from django.db import connection
 from django.db.models import Prefetch
 from django.shortcuts import get_object_or_404
-from rest_framework.decorators import api_view
+from rest_framework.decorators import api_view, authentication_classes, permission_classes
+from rest_framework.permissions import AllowAny
 from rest_framework.response import Response
 
 from .models import Book, Part, Question, Test, Topic
@@ -18,11 +19,15 @@ def full_test_queryset():
 
 
 @api_view(["GET"])
+@authentication_classes([])
+@permission_classes([AllowAny])
 def health(request):
     return Response({"service": "speaking", "status": "ok"})
 
 
 @api_view(["GET"])
+@authentication_classes([])
+@permission_classes([AllowAny])
 def health_db(request):
     try:
         with connection.cursor() as cursor:
@@ -53,3 +58,9 @@ def random_test(request):
     if test is None:
         return Response({"error": "No speaking tests loaded."}, status=404)
     return Response(TestDetailSerializer(test).data)
+
+
+@api_view(["GET"])
+def me(request):
+    return Response({"user_id": request.user.id, "role": request.user.role})
+

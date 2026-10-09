@@ -36,4 +36,13 @@ Phase 1 complete
 - [x] Tested /books/, /tests/random/, /tests/<id>/, and /tests/999999/ (404) ✅
 - [x] Git commit: read-only question APIs ✅
 
-Phase 2A complete; 2B (service authentication) waits for the team's decision
+Phase 2A complete.
+
+## Phase 2B Checklist
+- [x] Create speaking/authentication.py (GatewayAuthentication, GatewayUser) ✅
+- [x] Update config/settings.py (remove CORS, set GatewayAuthentication, INTERNAL_SERVICE_TOKEN) and requirements.txt ✅
+- [x] Update speaking/views.py (public health endpoints, me endpoint) & speaking/urls.py ✅
+- [x] Verified fail-closed with empty token (503) and authenticated gateway requests (200 / 401) ✅
+- [x] Git commit: accept only gateway requests (internal token) ✅
+
+Phase 2B complete in the service; the gateway route in fyp_root is Tanzeel's part.
