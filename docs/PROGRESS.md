@@ -27,6 +27,13 @@
 - [x] **B5** — load_speaking_data (books=15 tests=60 parts=180 cue_cards=60 topics=188 questions=612) ✅
 - [x] **B6** — Git commit: question bank tables and loader ✅
 - [x] **B7** — Final report ✅
-
 Phase 1 complete
 
+## Phase 2A Checklist
+- [x] Create speaking/serializers.py ✅
+- [x] Replace speaking/views.py with read-only question bank views ✅
+- [x] Update speaking/urls.py ✅
+- [x] Tested /books/, /tests/random/, /tests/<id>/, and /tests/999999/ (404) ✅
+- [x] Git commit: read-only question APIs ✅
+
+Phase 2A complete; 2B (service authentication) waits for the team's decision
