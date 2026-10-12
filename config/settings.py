@@ -13,6 +13,8 @@ ALLOWED_HOSTS = [h.strip() for h in os.getenv("ALLOWED_HOSTS", "127.0.0.1,localh
 ROOT_URLCONF = "config.urls"
 WSGI_APPLICATION = "config.wsgi.application"
 DEFAULT_AUTO_FIELD = "django.db.models.BigAutoField"
+AUDIO_ROOT = BASE_DIR / "audio"
+MAX_AUDIO_BYTES = int(os.getenv("MAX_AUDIO_MB", "10")) * 1024 * 1024
 INTERNAL_SERVICE_TOKEN = os.getenv("INTERNAL_SERVICE_TOKEN", "")
 APPEND_SLASH = False  # all our URLs are defined WITH a trailing slash
 
@@ -24,6 +26,15 @@ INSTALLED_APPS = [
 MIDDLEWARE = [
     "django.middleware.common.CommonMiddleware",
 ]
+
+SPEAKING_DEV_AUTH_BYPASS = os.getenv("SPEAKING_DEV_AUTH_BYPASS", "false").lower() == "true"
+if SPEAKING_DEV_AUTH_BYPASS:
+    if not DEBUG:
+        raise RuntimeError("SPEAKING_DEV_AUTH_BYPASS can only be used when DEBUG is true.")
+    import warnings
+
+    warnings.warn("SPEAKING_DEV_AUTH_BYPASS is ON: authentication is disabled (development only).")
+    MIDDLEWARE.insert(0, "speaking.dev_cors.DevCorsMiddleware")
 
 REST_FRAMEWORK = {
     "DEFAULT_RENDERER_CLASSES": ["rest_framework.renderers.JSONRenderer"],

@@ -62,5 +62,11 @@ class BookSerializer(serializers.ModelSerializer):
 class AnswerSerializer(serializers.Serializer):
     step_index = serializers.IntegerField(min_value=0)
     text = serializers.CharField(required=False, allow_blank=True, max_length=5000)
+    audio = serializers.FileField(required=False, allow_empty_file=True)
+
+    def validate(self, attrs):
+        if not attrs.get("audio") and not (attrs.get("text") or "").strip():
+            raise serializers.ValidationError("Provide a text answer or an audio recording.")
+        return attrs
 
 

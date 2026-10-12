@@ -1,3 +1,10 @@
+STEP_LIMITS = {
+    1: {"max_seconds": 60},
+    2: {"prep_seconds": 60, "max_seconds": 120},
+    3: {"max_seconds": 90},
+}
+
+
 def build_steps(test):
     """Flatten a test into an ordered list of steps: Part 1 questions, Part 2 cue card, Part 3 questions."""
     steps = []
@@ -21,6 +28,7 @@ def build_steps(test):
         add_questions(parts[3])
     for i, step in enumerate(steps):
         step["index"] = i
+        step.update(STEP_LIMITS.get(step["part"], {"max_seconds": 60}))
     return steps
 
 

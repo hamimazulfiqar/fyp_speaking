@@ -6,6 +6,7 @@ from rest_framework.decorators import api_view, authentication_classes, permissi
 from rest_framework.permissions import AllowAny
 from rest_framework.response import Response
 
+from .audio_service import AudioRejected, delete_audio, save_audio, validate_audio
 from .models import Book, Part, Question, ResponseRecord, Test, TestSession, Topic
 from .serializers import AnswerSerializer, BookSerializer, TestDetailSerializer
 from .session_service import build_steps, progress, session_payload, session_summary
@@ -116,25 +117,41 @@ def submit_answer(request, session_id):
     serializer = AnswerSerializer(data=request.data)
     serializer.is_valid(raise_exception=True)
     data = serializer.validated_data
-    with transaction.atomic():
-        session = get_object_or_404(_own_sessions(request).select_for_update(), pk=session_id)
-        if session.status != TestSession.Status.IN_PROGRESS:
-            return Response({"detail": "This session is not active.", "code": "session_not_active"}, status=409)
-        if data["step_index"] != session.current_index or session.current_index >= len(session.steps):
-            return Response(
-                {"detail": "That is not the current step.", "code": "wrong_step", "current_index": session.current_index},
-                status=409,
+    audio = data.get("audio")
+    if audio:
+        try:
+            validate_audio(audio)
+        except AudioRejected as exc:
+            return Response({"detail": str(exc), "code": "invalid_audio"}, status=400)
+
+    saved_path = ""
+    try:
+        with transaction.atomic():
+            session = get_object_or_404(_own_sessions(request).select_for_update(), pk=session_id)
+            if session.status != TestSession.Status.IN_PROGRESS:
+                return Response({"detail": "This session is not active.", "code": "session_not_active"}, status=409)
+            if data["step_index"] != session.current_index or session.current_index >= len(session.steps):
+                return Response(
+                    {"detail": "That is not the current step.", "code": "wrong_step", "current_index": session.current_index},
+                    status=409,
+                )
+            step = session.steps[session.current_index]
+            record = ResponseRecord.objects.create(
+                session=session,
+                step_index=session.current_index,
+                part_number=step["part"],
+                prompt_text=step["text"],
+                answer_text=data.get("text", ""),
             )
-        step = session.steps[session.current_index]
-        ResponseRecord.objects.create(
-            session=session,
-            step_index=session.current_index,
-            part_number=step["part"],
-            prompt_text=step["text"],
-            answer_text=data.get("text", ""),
-        )
-        session.current_index += 1
-        session.save(update_fields=["current_index"])
+            if audio:
+                saved_path = save_audio(audio, session.id, session.current_index)
+                record.audio_path = saved_path
+                record.save(update_fields=["audio_path"])
+            session.current_index += 1
+            session.save(update_fields=["current_index"])
+    except Exception:
+        delete_audio(saved_path)
+        raise
     return Response({"saved": True, **progress(session)}, status=201)
 
 
