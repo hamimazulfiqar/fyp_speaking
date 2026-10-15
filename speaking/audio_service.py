@@ -56,3 +56,11 @@ def delete_audio(relative_path):
         target.unlink()
     except FileNotFoundError:
         pass
+
+
+def absolute_audio_path(relative_path):
+    root = Path(settings.AUDIO_ROOT).resolve()
+    target = (root / relative_path).resolve()
+    if root not in target.parents or not target.is_file():
+        raise FileNotFoundError(relative_path)
+    return target

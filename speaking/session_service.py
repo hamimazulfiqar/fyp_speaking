@@ -1,3 +1,5 @@
+from .transcription_service import summarize_transcript
+
 STEP_LIMITS = {
     1: {"max_seconds": 60},
     2: {"prep_seconds": 60, "max_seconds": 120},
@@ -65,4 +67,17 @@ def session_payload(session):
     data["done"] = prog["done"]
     data["step"] = prog["step"] if session.status == "in_progress" else None
     return data
+
+
+def answer_summary(record):
+    return {
+        "step_index": record.step_index,
+        "part": record.part_number,
+        "prompt": record.prompt_text,
+        "has_audio": bool(record.audio_path),
+        "answer_text": record.answer_text,
+        "status": record.transcription_status,
+        "error": record.transcription_error,
+        "transcript": summarize_transcript(record.transcript),
+    }
 

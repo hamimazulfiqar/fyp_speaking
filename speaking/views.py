@@ -9,7 +9,8 @@ from rest_framework.response import Response
 from .audio_service import AudioRejected, delete_audio, save_audio, validate_audio
 from .models import Book, Part, Question, ResponseRecord, Test, TestSession, Topic
 from .serializers import AnswerSerializer, BookSerializer, TestDetailSerializer
-from .session_service import build_steps, progress, session_payload, session_summary
+from .session_service import answer_summary, build_steps, progress, session_payload, session_summary
+from .transcription_jobs import enqueue
 
 
 def full_test_queryset():
@@ -112,8 +113,11 @@ def session_detail(request, session_id):
     return Response(session_payload(session))
 
 
-@api_view(["POST"])
+@api_view(["GET", "POST"])
 def submit_answer(request, session_id):
+    if request.method == "GET":
+        return _answers_list(request, session_id)
+
     serializer = AnswerSerializer(data=request.data)
     serializer.is_valid(raise_exception=True)
     data = serializer.validated_data
@@ -146,7 +150,9 @@ def submit_answer(request, session_id):
             if audio:
                 saved_path = save_audio(audio, session.id, session.current_index)
                 record.audio_path = saved_path
-                record.save(update_fields=["audio_path"])
+                record.transcription_status = ResponseRecord.TranscriptionStatus.PENDING
+                record.save(update_fields=["audio_path", "transcription_status"])
+                transaction.on_commit(lambda rid=record.id: enqueue(rid))
             session.current_index += 1
             session.save(update_fields=["current_index"])
     except Exception:
@@ -167,5 +173,19 @@ def finish_session(request, session_id):
             session.save(update_fields=["status", "finished_at"])
     session = TestSession.objects.select_related("test__book").get(pk=session.pk)
     return Response(session_payload(session))
+
+
+def _answers_list(request, session_id):
+    session = get_object_or_404(_own_sessions(request), pk=session_id)
+    return Response([answer_summary(r) for r in session.responses.all()])
+
+
+@api_view(["GET"])
+def answer_detail(request, session_id, step_index):
+    session = get_object_or_404(_own_sessions(request), pk=session_id)
+    record = get_object_or_404(session.responses.all(), step_index=step_index)
+    data = answer_summary(record)
+    data["transcript"] = record.transcript  # the full JSON, including every word
+    return Response(data)
 
 

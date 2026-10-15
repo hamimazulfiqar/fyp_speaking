@@ -105,6 +105,20 @@ class ResponseRecord(models.Model):
     audio_path = models.CharField(max_length=500, blank=True, default="")  # filled in Phase 4
     created_at = models.DateTimeField(auto_now_add=True)
 
+    class TranscriptionStatus(models.TextChoices):
+        NONE = "none", "No audio"
+        PENDING = "pending", "Pending"
+        PROCESSING = "processing", "Processing"
+        DONE = "done", "Done"
+        FAILED = "failed", "Failed"
+
+    transcript = models.JSONField(null=True, blank=True)
+    transcription_status = models.CharField(
+        max_length=20, choices=TranscriptionStatus.choices, default=TranscriptionStatus.NONE
+    )
+    transcription_error = models.CharField(max_length=60, blank=True, default="")
+    transcribed_at = models.DateTimeField(null=True, blank=True)
+
     class Meta:
         ordering = ["step_index"]
         constraints = [
