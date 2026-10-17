@@ -1,7 +1,10 @@
+import logging
 import re
 import threading
 
 from django.conf import settings
+
+logger = logging.getLogger(__name__)
 
 FILLER_WORDS = {"um", "umm", "uh", "uhh", "er", "erm", "ah", "hmm", "mm", "mmm", "uhm"}
 # Nudges Whisper to keep hesitation sounds instead of cleaning them out of the transcript.
@@ -40,12 +43,51 @@ def clean_word(raw):
     return re.sub(r"[^\w']", "", (raw or "").lower())
 
 
+def decode_audio_ffmpeg(path):
+    """Decode any audio file to 16 kHz mono float32 with the ffmpeg program. Returns None if that is not possible."""
+    import shutil
+    import subprocess
+
+    import numpy as np
+
+    ffmpeg = shutil.which("ffmpeg")
+    if not ffmpeg:
+        return None
+    command = [ffmpeg, "-nostdin", "-v", "error", "-i", str(path), "-f", "f32le", "-ac", "1", "-ar", "16000", "-"]
+    try:
+        result = subprocess.run(command, capture_output=True, timeout=120, check=False)
+    except (OSError, subprocess.SubprocessError):
+        return None
+    if result.returncode != 0 or not result.stdout:
+        return None
+    return np.frombuffer(result.stdout, dtype=np.float32).copy()
+
+
+def _is_library_decode_error(exc):
+    traceback = exc.__traceback__
+    while traceback:
+        if traceback.tb_frame.f_code.co_name == "decode_audio":
+            return True
+        traceback = traceback.tb_next
+    return False
+
+
 def transcribe_audio(path):
     """Return (words, duration_seconds). Each word: word, start, end, probability."""
     model = get_model()
     try:
+        audio = decode_audio_ffmpeg(path)
+    except Exception as exc:
+        logger.exception("FFmpeg audio decoding failed for %s", path)
+        raise TranscriptionError("audio_unreadable") from exc
+
+    if audio is not None and len(audio) < 1600:
+        return [], len(audio) / 16000
+
+    source = audio if audio is not None else str(path)
+    try:
         segments, info = model.transcribe(
-            str(path),
+            source,
             language="en",
             beam_size=5,
             word_timestamps=True,
@@ -64,10 +106,10 @@ def transcribe_audio(path):
                         "probability": round(float(word.probability), 3),
                     }
                 )
-    except TranscriptionError:
-        raise
     except Exception as exc:
-        raise TranscriptionError("audio_unreadable") from exc
+        logger.exception("Audio transcription failed for %s", path)
+        code = "audio_unreadable" if audio is None and _is_library_decode_error(exc) else "transcription_error"
+        raise TranscriptionError(code) from exc
     return words, float(info.duration)
 
 

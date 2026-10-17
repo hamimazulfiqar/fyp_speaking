@@ -25,7 +25,8 @@ class Command(BaseCommand):
         try:
             words, duration = transcribe_audio(path)
         except TranscriptionError as exc:
-            raise CommandError(f"Transcription failed: {exc.code}")
+            cause = f" ({exc.__cause__!r})" if exc.__cause__ is not None else ""
+            raise CommandError(f"Transcription failed: {exc.code}{cause}")
         transcript = build_transcript(words, duration)
         result = transcript if options["full"] else summarize_transcript(transcript)
         self.stdout.write(json.dumps(result, indent=2, ensure_ascii=False))

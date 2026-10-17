@@ -39,6 +39,7 @@ def run_job(record_id):
             _fail(record_id, "audio_missing")
             return
         except TranscriptionError as exc:
+            logger.warning("Transcription failed for record %s: %s", record_id, exc.code, exc_info=exc.__cause__ or exc)
             _fail(record_id, exc.code)
             return
         except Exception:
