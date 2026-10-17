@@ -1,3 +1,4 @@
+from django.conf import settings
 from rest_framework import serializers
 
 from .models import Book, CueCard, Part, Question, Test, Topic
@@ -65,8 +66,10 @@ class AnswerSerializer(serializers.Serializer):
     audio = serializers.FileField(required=False, allow_empty_file=True)
 
     def validate(self, attrs):
-        if not attrs.get("audio") and not (attrs.get("text") or "").strip():
-            raise serializers.ValidationError("Provide a text answer or an audio recording.")
+        has_audio = bool(attrs.get("audio"))
+        has_text = bool((attrs.get("text") or "").strip())
+        if not has_audio and not (has_text and settings.SPEAKING_ALLOW_TEXT_ANSWERS):
+            raise serializers.ValidationError("Please record your answer.")
         return attrs
 
 

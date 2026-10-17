@@ -7,6 +7,7 @@ urlpatterns = [
     path("health/db/", views.health_db),
     path("me/", views.me),
     path("books/", views.book_list),
+    path("tests/", views.test_catalog),
     path("tests/random/", views.random_test),
     path("tests/<int:test_id>/", views.test_detail),
     path("sessions/", views.sessions_collection),

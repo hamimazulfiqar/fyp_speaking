@@ -7,6 +7,7 @@ from rest_framework.permissions import AllowAny
 from rest_framework.response import Response
 
 from .audio_service import AudioRejected, delete_audio, save_audio, validate_audio
+from .catalog_service import catalog_item, catalog_queryset
 from .models import Book, Part, Question, ResponseRecord, Test, TestSession, Topic
 from .serializers import AnswerSerializer, BookSerializer, TestDetailSerializer
 from .session_service import answer_summary, build_steps, progress, session_payload, session_summary
@@ -187,5 +188,11 @@ def answer_detail(request, session_id, step_index):
     data = answer_summary(record)
     data["transcript"] = record.transcript  # the full JSON, including every word
     return Response(data)
+
+
+@api_view(["GET"])
+def test_catalog(request):
+    items = [catalog_item(test) for test in catalog_queryset()]
+    return Response([item for item in items if item["ready"]])
 
 
