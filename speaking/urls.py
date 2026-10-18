@@ -15,4 +15,6 @@ urlpatterns = [
     path("sessions/<int:session_id>/answers/", views.submit_answer),
     path("sessions/<int:session_id>/answers/<int:step_index>/", views.answer_detail),
     path("sessions/<int:session_id>/finish/", views.finish_session),
+    path("sessions/<int:session_id>/score/", views.session_score),
+    path("sessions/<int:session_id>/score/retry/", views.retry_score),
 ]

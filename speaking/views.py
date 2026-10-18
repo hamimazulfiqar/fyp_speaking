@@ -1,3 +1,5 @@
+from datetime import timedelta
+
 from django.db import connection, transaction
 from django.db.models import Prefetch
 from django.shortcuts import get_object_or_404
@@ -8,9 +10,10 @@ from rest_framework.response import Response
 
 from .audio_service import AudioRejected, delete_audio, save_audio, validate_audio
 from .catalog_service import catalog_item, catalog_queryset
-from .models import Book, Part, Question, ResponseRecord, Test, TestSession, Topic
+from .models import Book, Part, Question, ResponseRecord, SessionScore, Test, TestSession, Topic
 from .serializers import AnswerSerializer, BookSerializer, TestDetailSerializer
-from .session_service import answer_summary, build_steps, progress, session_payload, session_summary
+from .scoring_jobs import enqueue_scoring
+from .session_service import answer_summary, build_steps, progress, score_payload, session_payload, session_summary
 from .transcription_jobs import enqueue
 
 
@@ -164,6 +167,7 @@ def submit_answer(request, session_id):
 
 @api_view(["POST"])
 def finish_session(request, session_id):
+    just_completed = False
     with transaction.atomic():
         session = get_object_or_404(_own_sessions(request).select_for_update(), pk=session_id)
         if session.status == TestSession.Status.ABANDONED:
@@ -172,8 +176,35 @@ def finish_session(request, session_id):
             session.status = TestSession.Status.COMPLETED
             session.finished_at = timezone.now()
             session.save(update_fields=["status", "finished_at"])
+            just_completed = True
+    if just_completed:
+        SessionScore.objects.get_or_create(session=session)
+        enqueue_scoring(session.id)
     session = TestSession.objects.select_related("test__book").get(pk=session.pk)
     return Response(session_payload(session))
+
+
+@api_view(["GET"])
+def session_score(request, session_id):
+    session = get_object_or_404(_own_sessions(request), pk=session_id)
+    return Response(score_payload(session))
+
+
+@api_view(["POST"])
+def retry_score(request, session_id):
+    session = get_object_or_404(_own_sessions(request), pk=session_id)
+    if session.status != TestSession.Status.COMPLETED:
+        return Response({"detail": "Finish the test before scoring it.", "code": "session_not_completed"}, status=409)
+    score, created = SessionScore.objects.get_or_create(session=session)
+    stale = timezone.now() - score.updated_at > timedelta(minutes=10)
+    busy = (not created) and score.status in (SessionScore.Status.PENDING, SessionScore.Status.PROCESSING) and not stale
+    if score.status == SessionScore.Status.DONE or busy:
+        return Response(score_payload(session))
+    SessionScore.objects.filter(pk=score.pk).update(
+        status=SessionScore.Status.PENDING, error="", updated_at=timezone.now()
+    )
+    enqueue_scoring(session.id, force=True)
+    return Response(score_payload(session), status=202)
 
 
 def _answers_list(request, session_id):

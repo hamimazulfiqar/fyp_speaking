@@ -125,3 +125,22 @@ class ResponseRecord(models.Model):
             models.UniqueConstraint(fields=["session", "step_index"], name="uq_speaking_response_session_step"),
         ]
 
+
+class SessionScore(models.Model):
+    class Status(models.TextChoices):
+        PENDING = "pending", "Pending"
+        PROCESSING = "processing", "Processing"
+        DONE = "done", "Done"
+        FAILED = "failed", "Failed"
+        UNAVAILABLE = "unavailable", "Unavailable"
+
+    session = models.OneToOneField(TestSession, on_delete=models.CASCADE, related_name="score")
+    status = models.CharField(max_length=20, choices=Status.choices, default=Status.PENDING)
+    error = models.CharField(max_length=60, blank=True, default="")
+    result = models.JSONField(null=True, blank=True)
+    overall_band = models.FloatField(null=True, blank=True)
+    model_name = models.CharField(max_length=100, blank=True, default="")
+    attempts = models.PositiveSmallIntegerField(default=0)
+    created_at = models.DateTimeField(auto_now_add=True)
+    updated_at = models.DateTimeField(auto_now=True)
+

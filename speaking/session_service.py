@@ -1,4 +1,6 @@
 from .transcription_service import summarize_transcript
+from .models import SessionScore
+from .scoring_service import DISCLAIMER
 
 STEP_LIMITS = {
     1: {"max_seconds": 60},
@@ -79,5 +81,19 @@ def answer_summary(record):
         "status": record.transcription_status,
         "error": record.transcription_error,
         "transcript": summarize_transcript(record.transcript),
+    }
+
+
+def score_payload(session):
+    score = SessionScore.objects.filter(session=session).first()
+    if score is None:
+        return {"status": "not_started", "error": "", "overall_band": None, "result": None, "model_name": "", "disclaimer": DISCLAIMER}
+    return {
+        "status": score.status,
+        "error": score.error,
+        "overall_band": score.overall_band,
+        "result": score.result if score.status == "done" else None,
+        "model_name": score.model_name,
+        "disclaimer": DISCLAIMER,
     }
 
