@@ -11,6 +11,7 @@ from rest_framework.response import Response
 from .audio_service import AudioRejected, delete_audio, save_audio, validate_audio
 from .catalog_service import catalog_item, catalog_queryset
 from .models import Book, Part, Question, ResponseRecord, SessionScore, Test, TestSession, Topic
+from .progress_service import CRITERIA, progress_summary
 from .serializers import AnswerSerializer, BookSerializer, TestDetailSerializer
 from .scoring_jobs import enqueue_scoring
 from .session_service import answer_summary, build_steps, progress, score_payload, session_payload, session_summary
@@ -84,8 +85,15 @@ def _own_sessions(request):
 @api_view(["GET", "POST"])
 def sessions_collection(request):
     if request.method == "GET":
-        sessions = _own_sessions(request).select_related("test__book")[:20]
-        return Response([session_summary(s) for s in sessions])
+        sessions = _own_sessions(request).select_related("test__book", "score")
+        wanted = request.query_params.get("status")
+        if wanted in {choice.value for choice in TestSession.Status}:
+            sessions = sessions.filter(status=wanted)
+        try:
+            limit = max(1, min(100, int(request.query_params.get("limit", 20))))
+        except ValueError:
+            limit = 20
+        return Response([session_summary(s) for s in sessions[:limit]])
 
     test_id = request.data.get("test_id") if hasattr(request.data, "get") else None
     if test_id is not None:
@@ -232,5 +240,37 @@ def answer_detail(request, session_id, step_index):
 def test_catalog(request):
     items = [catalog_item(test) for test in catalog_queryset()]
     return Response([item for item in items if item["ready"]])
+
+
+@api_view(["GET"])
+def my_progress(request):
+    sessions = (
+        _own_sessions(request)
+        .filter(status=TestSession.Status.COMPLETED)
+        .select_related("test__book", "score")
+        .order_by("finished_at", "id")[:500]
+    )
+    attempts = []
+    for s in sessions:
+        score = getattr(s, "score", None)
+        done = score is not None and score.status == "done" and isinstance(score.result, dict)
+        bands = None
+        if done:
+            bands = {
+                key: score.result[key]["band"]
+                for key in CRITERIA
+                if isinstance(score.result.get(key), dict) and "band" in score.result[key]
+            }
+        attempts.append(
+            {
+                "session_id": s.id,
+                "finished_at": s.finished_at.isoformat() if s.finished_at else None,
+                "book": s.test.book.book_name,
+                "test_number": s.test.test_number,
+                "overall_band": score.overall_band if done else None,
+                "bands": bands,
+            }
+        )
+    return Response(progress_summary(attempts))
 
 

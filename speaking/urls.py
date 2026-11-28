@@ -10,6 +10,7 @@ urlpatterns = [
     path("tests/", views.test_catalog),
     path("tests/random/", views.random_test),
     path("tests/<int:test_id>/", views.test_detail),
+    path("progress/", views.my_progress),
     path("sessions/", views.sessions_collection),
     path("sessions/<int:session_id>/", views.session_detail),
     path("sessions/<int:session_id>/answers/", views.submit_answer),

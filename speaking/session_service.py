@@ -5,7 +5,7 @@ from .scoring_service import DISCLAIMER
 STEP_LIMITS = {
     1: {"max_seconds": 60},
     2: {"prep_seconds": 60, "max_seconds": 120},
-    3: {"max_seconds": 90},
+    3: {"max_seconds": 60},
 }
 
 
@@ -52,6 +52,7 @@ def progress(session):
 
 def session_summary(session):
     test = session.test
+    score = getattr(session, "score", None)
     return {
         "id": session.id,
         "status": session.status,
@@ -60,6 +61,7 @@ def session_summary(session):
         "current_index": session.current_index,
         "started_at": session.started_at,
         "finished_at": session.finished_at,
+        "score": {"status": score.status, "overall_band": score.overall_band} if score is not None else None,
     }
 
 
