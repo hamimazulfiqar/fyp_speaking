@@ -187,6 +187,13 @@ def finish_session(request, session_id):
 @api_view(["GET"])
 def session_score(request, session_id):
     session = get_object_or_404(_own_sessions(request), pk=session_id)
+    score = SessionScore.objects.filter(session=session).first()
+    if (
+        score
+        and score.status in (SessionScore.Status.PENDING, SessionScore.Status.PROCESSING)
+        and timezone.now() - score.updated_at > timedelta(minutes=8)
+    ):
+        SessionScore.objects.filter(pk=score.pk).update(status=SessionScore.Status.FAILED, error="stalled")
     return Response(score_payload(session))
 
 

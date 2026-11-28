@@ -33,11 +33,16 @@ def _finish(score_id, status, error="", result=None, model_name=""):
 
 def _collect_answers(session):
     deadline = time.monotonic() + WAIT_FOR_TRANSCRIPTS_SECONDS
+    last_wait_log = 0
     while True:
         records = list(session.responses.order_by("step_index"))
         waiting = [r for r in records if r.audio_path and r.transcription_status in ("pending", "processing")]
         if not waiting or time.monotonic() >= deadline:
             break
+        now = time.monotonic()
+        if now - last_wait_log >= 10:
+            logger.info("waiting for %s transcripts", len(waiting))
+            last_wait_log = now
         time.sleep(2)
     answers = []
     for record in records:
@@ -68,6 +73,8 @@ def _has_content(answers):
 
 
 def _run(session_id, force):
+    started_at = time.monotonic()
+    logger.info("job started session=%s force=%s", session_id, force)
     session = TestSession.objects.filter(pk=session_id).first()
     if session is None:
         return
@@ -79,17 +86,33 @@ def _run(session_id, force):
     )
     if not settings.GEMINI_API_KEY:
         _finish(score.pk, STATUS.UNAVAILABLE, error="no_api_key")
+        logger.error("scoring failed for session %s: no_api_key", session_id)
         return
     answers = _collect_answers(session)
     if not _has_content(answers):
         _finish(score.pk, STATUS.FAILED, error="no_content")
+        logger.error("scoring failed for session %s: no_content", session_id)
         return
     try:
+        use_audio = settings.SCORE_PRONUNCIATION_WITH_AUDIO
+        logger.info(
+            "calling model %s with %s answers, audio=%s",
+            settings.GEMINI_MODEL,
+            len(answers),
+            use_audio,
+        )
         result, _used = generate_score(answers, settings.SCORE_PRONUNCIATION_WITH_AUDIO)
     except ScoringError as exc:
         _finish(score.pk, STATUS.FAILED, error=exc.code)
+        logger.error("scoring failed for session %s: %s", session_id, exc.code)
         return
     _finish(score.pk, STATUS.DONE, result=result, model_name=settings.GEMINI_MODEL)
+    logger.info(
+        "scored session %s in %.2f s, overall %s",
+        session_id,
+        time.monotonic() - started_at,
+        result.get("overall_band"),
+    )
 
 
 def run_job(session_id, force=False):
@@ -97,7 +120,7 @@ def run_job(session_id, force=False):
     try:
         _run(session_id, force)
     except Exception:
-        logger.exception("Scoring crashed for session %s", session_id)
+        logger.error("scoring failed for session %s: scoring_error", session_id)
         SessionScore.objects.filter(session_id=session_id).update(
             status=STATUS.FAILED, error="scoring_error", updated_at=timezone.now()
         )
