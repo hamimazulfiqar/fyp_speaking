@@ -7,7 +7,7 @@ from django.db.models import Max, Prefetch
 from django.shortcuts import get_object_or_404
 from django.utils import timezone
 from rest_framework.decorators import api_view, authentication_classes, permission_classes
-from rest_framework.permissions import AllowAny
+from rest_framework.permissions import AllowAny, IsAuthenticated
 from rest_framework.response import Response
 
 from .audio_service import AudioRejected, delete_audio, save_audio, validate_audio
@@ -278,7 +278,7 @@ def admin_test_list(request):
 
 
 @api_view(["POST"])
-@permission_classes([IsAdminRole])
+@permission_classes([IsAuthenticated])
 def admin_generate_test(request):
     theme = request.data.get("theme", "") if hasattr(request.data, "get") else ""
     theme = re.sub(r"[^\w\s,.&'-]", "", theme).strip()[:60] if isinstance(theme, str) else ""
