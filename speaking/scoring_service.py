@@ -280,12 +280,12 @@ def _guard(call):
         raise ScoringError("scoring_error") from None
 
 
-def call_gemini(parts, system=SYSTEM_PROMPT):
+def call_gemini(parts, system=SYSTEM_PROMPT, temperature=0.2):
     model = urllib.parse.quote(settings.GEMINI_MODEL, safe="")
     url = f"{API_ROOT}/models/{model}:generateContent"
     body = {
         "contents": [{"role": "user", "parts": parts}],
-        "generationConfig": {"temperature": 0.2, "maxOutputTokens": 8192, "responseMimeType": "application/json"},
+        "generationConfig": {"temperature": temperature, "maxOutputTokens": 8192, "responseMimeType": "application/json"},
     }
     if system:
         body["systemInstruction"] = {"parts": [{"text": system}]}

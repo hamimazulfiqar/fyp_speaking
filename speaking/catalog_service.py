@@ -35,4 +35,8 @@ def catalog_item(test):
         "question_count": questions,
         "step_count": questions + (1 if has_card else 0),
         "ready": questions > 0 and has_card,
+        "status": test.status,
+        "source": test.source,
+        "created_at": test.created_at.isoformat() if test.created_at else None,
+        "generation_error": test.generation_error,
     }

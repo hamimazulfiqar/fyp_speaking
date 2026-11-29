@@ -1,4 +1,5 @@
 from django.db import models
+from django.utils import timezone
 
 
 class Book(models.Model):
@@ -11,6 +12,24 @@ class Book(models.Model):
 class Test(models.Model):
     book = models.ForeignKey(Book, on_delete=models.PROTECT, related_name="tests")
     test_number = models.IntegerField()
+
+    class Status(models.TextChoices):
+        GENERATING = "generating", "Generating"
+        DRAFT = "draft", "Draft"
+        PUBLISHED = "published", "Published"
+        FAILED = "failed", "Failed"
+
+    class Source(models.TextChoices):
+        CAMBRIDGE = "cambridge", "Cambridge book"
+        GENERATED = "generated", "AI-generated"
+
+    status = models.CharField(max_length=20, choices=Status.choices, default=Status.PUBLISHED, db_index=True)
+    source = models.CharField(max_length=20, choices=Source.choices, default=Source.CAMBRIDGE)
+    created_by = models.CharField(max_length=64, blank=True, default="")
+    created_at = models.DateTimeField(default=timezone.now)
+    generation_model = models.CharField(max_length=100, blank=True, default="")
+    generation_error = models.CharField(max_length=60, blank=True, default="")
+    generation_meta = models.JSONField(null=True, blank=True)
 
     class Meta:
         constraints = [

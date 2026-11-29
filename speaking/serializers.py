@@ -43,7 +43,7 @@ class TestDetailSerializer(serializers.ModelSerializer):
 
     class Meta:
         model = Test
-        fields = ["id", "book", "test_number", "parts"]
+        fields = ["id", "book", "test_number", "parts", "status", "source"]
 
 
 class TestSummarySerializer(serializers.ModelSerializer):

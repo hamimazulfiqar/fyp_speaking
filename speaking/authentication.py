@@ -30,6 +30,9 @@ class GatewayAuthentication(BaseAuthentication):
     """Accept only requests forwarded by fyp_root with the shared internal token."""
 
     def authenticate(self, request):
+        if settings.SPEAKING_DEV_AUTH_BYPASS:
+            return GatewayUser("dev-user", getattr(settings, "SPEAKING_DEV_ROLE", "student")), None
+
         expected = settings.INTERNAL_SERVICE_TOKEN
         if not expected:
             raise ServiceNotConfigured()  # fail closed: never accept requests when no token is set

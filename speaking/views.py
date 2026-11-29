@@ -1,7 +1,9 @@
 from datetime import timedelta
+import re
 
+from django.conf import settings
 from django.db import connection, transaction
-from django.db.models import Prefetch
+from django.db.models import Max, Prefetch
 from django.shortcuts import get_object_or_404
 from django.utils import timezone
 from rest_framework.decorators import api_view, authentication_classes, permission_classes
@@ -12,10 +14,16 @@ from .audio_service import AudioRejected, delete_audio, save_audio, validate_aud
 from .catalog_service import catalog_item, catalog_queryset
 from .models import Book, Part, Question, ResponseRecord, SessionScore, Test, TestSession, Topic
 from .progress_service import CRITERIA, progress_summary
+from .permissions import IsAdminRole
 from .serializers import AnswerSerializer, BookSerializer, TestDetailSerializer
 from .scoring_jobs import enqueue_scoring
 from .session_service import answer_summary, build_steps, progress, score_payload, session_payload, session_summary
 from .transcription_jobs import enqueue
+from .generation_jobs import STALE_MINUTES, create_generating_test, enqueue_generation
+
+
+def _is_admin(request):
+    return getattr(request.user, "role", "") in settings.SPEAKING_ADMIN_ROLES
 
 
 def full_test_queryset():
@@ -49,21 +57,30 @@ def health_db(request):
 
 @api_view(["GET"])
 def book_list(request):
+    tests = Test.objects.order_by("test_number")
+    if not _is_admin(request):
+        tests = tests.filter(status=Test.Status.PUBLISHED)
     books = Book.objects.prefetch_related(
-        Prefetch("tests", queryset=Test.objects.order_by("test_number"))
+        Prefetch("tests", queryset=tests)
     ).order_by("id")
     return Response(BookSerializer(books, many=True).data)
 
 
 @api_view(["GET"])
 def test_detail(request, test_id):
-    test = get_object_or_404(full_test_queryset(), pk=test_id)
+    tests = full_test_queryset()
+    if not _is_admin(request):
+        tests = tests.filter(status=Test.Status.PUBLISHED)
+    test = get_object_or_404(tests, pk=test_id)
     return Response(TestDetailSerializer(test).data)
 
 
 @api_view(["GET"])
 def random_test(request):
-    test = full_test_queryset().order_by("?").first()
+    tests = full_test_queryset()
+    if not _is_admin(request):
+        tests = tests.filter(status=Test.Status.PUBLISHED)
+    test = tests.order_by("?").first()
     if test is None:
         return Response({"error": "No speaking tests loaded."}, status=404)
     return Response(TestDetailSerializer(test).data)
@@ -71,7 +88,7 @@ def random_test(request):
 
 @api_view(["GET"])
 def me(request):
-    return Response({"user_id": request.user.id, "role": request.user.role})
+    return Response({"user_id": request.user.id, "role": request.user.role, "is_admin": _is_admin(request)})
 
 
 def _user_id(request):
@@ -101,9 +118,9 @@ def sessions_collection(request):
             test_id = int(test_id)
         except (TypeError, ValueError):
             return Response({"detail": "test_id must be a number.", "code": "invalid_test_id"}, status=400)
-        test = Test.objects.select_related("book").filter(pk=test_id).first()
+        test = Test.objects.select_related("book").filter(pk=test_id, status=Test.Status.PUBLISHED).first()
     else:
-        test = Test.objects.select_related("book").order_by("?").first()
+        test = Test.objects.select_related("book").filter(status=Test.Status.PUBLISHED).order_by("?").first()
     if test is None:
         return Response({"detail": "Speaking test not found.", "code": "test_not_found"}, status=404)
 
@@ -238,8 +255,84 @@ def answer_detail(request, session_id, step_index):
 
 @api_view(["GET"])
 def test_catalog(request):
-    items = [catalog_item(test) for test in catalog_queryset()]
+    items = [catalog_item(test) for test in catalog_queryset().filter(status=Test.Status.PUBLISHED)]
     return Response([item for item in items if item["ready"]])
+
+
+def _mark_stale_generations():
+    cutoff = timezone.now() - timedelta(minutes=STALE_MINUTES)
+    Test.objects.filter(status=Test.Status.GENERATING, created_at__lt=cutoff).update(
+        status=Test.Status.FAILED, generation_error="stalled"
+    )
+
+
+@api_view(["GET"])
+@permission_classes([IsAdminRole])
+def admin_test_list(request):
+    _mark_stale_generations()
+    tests = catalog_queryset().order_by("-id")
+    source = request.query_params.get("source")
+    if source in {choice.value for choice in Test.Source}:
+        tests = tests.filter(source=source)
+    return Response([catalog_item(test) for test in tests[:200]])
+
+
+@api_view(["POST"])
+@permission_classes([IsAdminRole])
+def admin_generate_test(request):
+    theme = request.data.get("theme", "") if hasattr(request.data, "get") else ""
+    theme = re.sub(r"[^\w\s,.&'-]", "", theme).strip()[:60] if isinstance(theme, str) else ""
+    _mark_stale_generations()
+    if Test.objects.filter(source=Test.Source.GENERATED, status=Test.Status.GENERATING).exists():
+        return Response({"detail": "A test is already being generated.", "code": "generation_busy"}, status=409)
+    recent = Test.objects.filter(
+        created_by=str(request.user.id),
+        source=Test.Source.GENERATED,
+        created_at__gte=timezone.now() - timedelta(hours=1),
+    ).count()
+    if recent >= settings.SPEAKING_GENERATE_LIMIT_PER_HOUR:
+        return Response({"detail": "Generation limit reached. Please try again later.", "code": "generation_limit"}, status=429)
+    test = create_generating_test(request.user.id)
+    enqueue_generation(test.id, theme)
+    return Response(catalog_item(catalog_queryset().get(pk=test.pk)), status=202)
+
+
+@api_view(["GET", "DELETE"])
+@permission_classes([IsAdminRole])
+def admin_test_detail(request, test_id):
+    test = get_object_or_404(Test, pk=test_id)
+    if request.method == "DELETE":
+        if test.source != Test.Source.GENERATED or test.status not in (Test.Status.DRAFT, Test.Status.FAILED):
+            return Response({"detail": "Only draft or failed generated tests can be deleted.", "code": "not_deletable"}, status=409)
+        if test.sessions.exists():
+            return Response({"detail": "This test already has attempts.", "code": "has_attempts"}, status=409)
+        test.delete()
+        return Response({"deleted": True, "id": test_id})
+    full = get_object_or_404(full_test_queryset(), pk=test_id)
+    return Response(TestDetailSerializer(full).data)
+
+
+def _set_status(request, test_id, allowed_from, new_status):
+    test = get_object_or_404(Test, pk=test_id)
+    if test.source != Test.Source.GENERATED or test.status not in allowed_from:
+        return Response({"detail": "This change is not allowed for this test.", "code": "invalid_state"}, status=409)
+    if new_status == Test.Status.PUBLISHED and not catalog_item(catalog_queryset().get(pk=test.pk))["ready"]:
+        return Response({"detail": "The test has no content.", "code": "test_empty"}, status=409)
+    test.status = new_status
+    test.save(update_fields=["status"])
+    return Response(catalog_item(catalog_queryset().get(pk=test.pk)))
+
+
+@api_view(["POST"])
+@permission_classes([IsAdminRole])
+def admin_publish_test(request, test_id):
+    return _set_status(request, test_id, (Test.Status.DRAFT,), Test.Status.PUBLISHED)
+
+
+@api_view(["POST"])
+@permission_classes([IsAdminRole])
+def admin_unpublish_test(request, test_id):
+    return _set_status(request, test_id, (Test.Status.PUBLISHED,), Test.Status.DRAFT)
 
 
 @api_view(["GET"])
