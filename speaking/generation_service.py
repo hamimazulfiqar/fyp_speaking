@@ -158,7 +158,12 @@ def generate_content(examples, avoid_topics, theme, question_index, card_index):
     for attempt in range(3):
         try:
             parts = build_parts(examples, avoid_topics, theme, feedback)
-            reply = call_gemini(parts, system=SYSTEM_PROMPT, temperature=settings.GENERATION_TEMPERATURE)
+            reply = call_gemini(
+                parts,
+                system=SYSTEM_PROMPT,
+                temperature=settings.GENERATION_TEMPERATURE,
+                timeout=settings.GENERATION_TIMEOUT_SECONDS,
+            )
             content = validate_generated(extract_json(reply))
             problems = similarity_problems(content, question_index, card_index)
             if problems:
