@@ -277,6 +277,18 @@ def admin_test_list(request):
     return Response([catalog_item(test) for test in tests[:200]])
 
 
+@api_view(["GET"])
+@permission_classes([IsAuthenticated])
+def generated_test_status(request, test_id):
+    test = get_object_or_404(
+        Test,
+        pk=test_id,
+        source=Test.Source.GENERATED,
+        created_by=str(request.user.id),
+    )
+    return Response(catalog_item(catalog_queryset().get(pk=test.pk)))
+
+
 @api_view(["POST"])
 @permission_classes([IsAuthenticated])
 def admin_generate_test(request):

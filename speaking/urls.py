@@ -8,6 +8,7 @@ urlpatterns = [
     path("me/", views.me),
     path("books/", views.book_list),
     path("tests/", views.test_catalog),
+    path("tests/generated/<int:test_id>/", views.generated_test_status),
     path("admin/tests/", views.admin_test_list),
     path("admin/tests/generate/", views.admin_generate_test),
     path("admin/tests/<int:test_id>/", views.admin_test_detail),

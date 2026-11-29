@@ -29,7 +29,6 @@ SPEAKING_ADMIN_ROLES = {r.strip() for r in os.getenv("SPEAKING_ADMIN_ROLES", "ad
 SPEAKING_DEV_ROLE = os.getenv("SPEAKING_DEV_ROLE", "student")  # only used when the dev no-login switch is on
 SPEAKING_GENERATED_BOOK = "VeneraIELTS Generated"
 SPEAKING_GENERATE_LIMIT_PER_HOUR = int(os.getenv("SPEAKING_GENERATE_LIMIT_PER_HOUR", "10"))
-SPEAKING_AUTO_PUBLISH_GENERATED = os.getenv("SPEAKING_AUTO_PUBLISH_GENERATED", "false").lower() == "true"
 GENERATION_EXAMPLE_COUNT = int(os.getenv("GENERATION_EXAMPLE_COUNT", "3"))
 GENERATION_TEMPERATURE = float(os.getenv("GENERATION_TEMPERATURE", "0.9"))
 SPEAKING_ALLOW_TEXT_ANSWERS = DEBUG  # typed answers are a development testing aid only

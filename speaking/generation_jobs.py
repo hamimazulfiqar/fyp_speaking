@@ -137,7 +137,8 @@ def _run(test_id, theme):
         if locked.status != Test.Status.GENERATING:
             return
         save_content(locked, content)
-        locked.status = Test.Status.PUBLISHED if settings.SPEAKING_AUTO_PUBLISH_GENERATED else Test.Status.DRAFT
+        # Until admin review is available, publish generated tests so their requester can attempt them.
+        locked.status = Test.Status.PUBLISHED
         locked.generation_model = settings.GEMINI_MODEL
         locked.generation_error = ""
         locked.generation_meta = {"examples": picked, "attempts": attempts, "theme": theme}
