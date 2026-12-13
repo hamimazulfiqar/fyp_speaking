@@ -1,4 +1,5 @@
 from datetime import timedelta
+import logging
 import re
 
 from django.conf import settings
@@ -19,6 +20,20 @@ from .serializers import AnswerSerializer, BookSerializer, TestDetailSerializer
 from .scoring_jobs import enqueue_scoring
 from .session_service import answer_summary, build_steps, progress, score_payload, session_payload, session_summary
 from .transcription_jobs import enqueue
+
+logger = logging.getLogger(__name__)
+
+
+def _enqueue_transcription(record_id):
+    """A transcription queue failure must not turn a committed answer into an HTTP 500."""
+    try:
+        enqueue(record_id)
+    except Exception:
+        logger.exception("Could not queue transcription for response %s", record_id)
+        ResponseRecord.objects.filter(pk=record_id).update(
+            transcription_status=ResponseRecord.TranscriptionStatus.FAILED,
+            transcription_error="queue_unavailable",
+        )
 from .generation_jobs import STALE_MINUTES, create_generating_test, enqueue_generation
 
 
@@ -181,7 +196,7 @@ def submit_answer(request, session_id):
                 record.audio_path = saved_path
                 record.transcription_status = ResponseRecord.TranscriptionStatus.PENDING
                 record.save(update_fields=["audio_path", "transcription_status"])
-                transaction.on_commit(lambda rid=record.id: enqueue(rid))
+                transaction.on_commit(lambda rid=record.id: _enqueue_transcription(rid))
             session.current_index += 1
             session.save(update_fields=["current_index"])
     except Exception:
@@ -286,7 +301,10 @@ def generated_test_status(request, test_id):
         source=Test.Source.GENERATED,
         created_by=str(request.user.id),
     )
-    return Response(catalog_item(catalog_queryset().get(pk=test.pk)))
+    item = catalog_item(catalog_queryset().get(pk=test.pk))
+    if test.status == Test.Status.PUBLISHED:
+        item.update(TestDetailSerializer(full_test_queryset().get(pk=test.pk)).data)
+    return Response(item)
 
 
 @api_view(["POST"])
